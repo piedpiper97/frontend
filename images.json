@@ -1,6 +1,6 @@
 {
   "title": "The Most Important Images in History",
-  "count": 119,
+  "count": 144,
   "images": [
     {
       "id": 1,
@@ -20,23 +20,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras"
     },
     {
-      "id": 2,
-      "title": "Boulevard du Temple",
-      "category": "Society",
-      "date": "1838",
-      "description": "Louis Daguerre's view of a busy Paris street. The long exposure erased moving traffic, leaving a man having his boots shined as the first person ever photographed.",
-      "photographer": "Louis Daguerre",
-      "image": "images/002-boulevard-du-temple.jpg",
-      "credits": {
-        "author": "Louis Daguerre",
-        "source": "Scanned from The Photography Book, Phaidon Press, London, 1997.",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Boulevard_du_Temple_(Daguerre)"
-    },
-    {
       "id": 3,
       "title": "Self-portrait of Robert Cornelius",
       "category": "Culture",
@@ -52,40 +35,6 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:1839_Self-portrait_by_Robert_Cornelius_(cropped).jpg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Robert_Cornelius"
-    },
-    {
-      "id": 4,
-      "title": "The Valley of the Shadow of Death",
-      "category": "War & Conflict",
-      "date": "1855-04-23",
-      "description": "One of the first well-known photographs of war, showing a cannonball-strewn road in the Crimean War.",
-      "photographer": "Roger Fenton",
-      "image": "images/004-the-valley-of-the-shadow-of-death.jpg",
-      "credits": {
-        "author": "Roger Fenton",
-        "source": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsca.35546.This tag does not indicate the copyright status of the attached w",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Valley_of_the_shadow_of_death.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Valley_of_the_Shadow_of_Death_(photograph)"
-    },
-    {
-      "id": 5,
-      "title": "A Harvest of Death",
-      "category": "War & Conflict",
-      "date": "1863-07",
-      "description": "Dead soldiers on the field at Gettysburg. Images like this brought the reality of the American Civil War to civilians for the first time.",
-      "photographer": "Timothy H. O'Sullivan",
-      "image": "images/005-a-harvest-of-death.jpg",
-      "credits": {
-        "author": "Timothy H. O'Sullivan",
-        "source": "ugEatf974WDGiQ at Google Cultural Institute maximum zoom level",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Timothy_H._O%27Sullivan_(American_-_A_Harvest_of_Death_-_Google_Art_Project.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/A_Harvest_of_Death"
     },
     {
       "id": 6,
@@ -105,40 +54,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Whipped_Peter"
     },
     {
-      "id": 7,
-      "title": "Abraham Lincoln portrait",
-      "category": "Politics",
-      "date": "1863-11-08",
-      "description": "Alexander Gardner's portrait of Lincoln taken days before the Gettysburg Address, one of the defining images of the American president.",
-      "photographer": "Alexander Gardner",
-      "image": "images/007-abraham-lincoln-portrait.jpg",
-      "credits": {
-        "author": "Alexander Gardner",
-        "source": "museums.fivecolleges.edu",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
-    },
-    {
-      "id": 8,
-      "title": "Frederick Douglass",
-      "category": "Politics",
-      "date": "c. 1879",
-      "description": "Abolitionist Frederick Douglass was the most photographed American of the 19th century and used portraits deliberately to counter racist caricatures.",
-      "photographer": "George K. Warren",
-      "image": "images/008-frederick-douglass.jpg",
-      "credits": {
-        "author": "George Kendall Warren",
-        "source": "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Douglass"
-    },
-    {
       "id": 9,
       "title": "The Horse in Motion",
       "category": "Science & Technology",
@@ -154,74 +69,6 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:The_Horse_in_motion._%22Abe_Edgington,%22_owned_by_Leland_Stanford;_driven_by_C._Marvin,_trotting_at_a_2-24_gait_over_the_Palo_Alto_track,_15th_June_1878_LOC_13624627695.jpg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/The_Horse_in_Motion"
-    },
-    {
-      "id": 10,
-      "title": "Geronimo",
-      "category": "Politics",
-      "date": "1887",
-      "description": "Portrait of the Apache leader Geronimo, who resisted Mexican and US expansion into Apache lands for decades.",
-      "photographer": "Ben Wittick",
-      "image": "images/010-geronimo.jpg",
-      "credits": {
-        "author": "Ben Wittick",
-        "source": "U.S. National Archives and Records Administration",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Geronimo_(Goyathlay),_a_Chiricahua_Apache,_full-length,_kneeling_with_rifle,_1887_-_NARA_-_530880.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Geronimo"
-    },
-    {
-      "id": 11,
-      "title": "Bandit's Roost",
-      "category": "Society",
-      "date": "1888",
-      "description": "Jacob Riis's flash photograph of a New York slum alley. His book How the Other Half Lives pushed the city to reform tenement housing.",
-      "photographer": "Jacob Riis",
-      "image": "images/011-bandit-s-roost.jpg",
-      "credits": {
-        "author": "Jacob Riis / Adam Cuerden",
-        "source": "Museum of Modern Art",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Bandits_Roost,_59_and_a_half_Mulberry_Street.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Bandit's_Roost"
-    },
-    {
-      "id": 12,
-      "title": "Bison skull pile",
-      "category": "Nature",
-      "date": "c. 1892",
-      "description": "A mountain of bison skulls waiting to be ground into fertilizer, a stark record of the near-extinction of the American bison.",
-      "photographer": "Unknown photographer",
-      "image": "images/012-bison-skull-pile.jpg",
-      "credits": {
-        "author": "Unknown authorPhoto edited by User:PawełMM",
-        "source": "Burton Historical Collection, Detroit Public Library",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Bison_hunting"
-    },
-    {
-      "id": 13,
-      "title": "Hand mit Ringen",
-      "category": "Science & Technology",
-      "date": "1895-12-22",
-      "description": "The first medical X-ray: Wilhelm Röntgen's image of his wife Anna Bertha's hand, wedding ring included.",
-      "photographer": "Wilhelm Röntgen",
-      "image": "images/013-hand-mit-ringen.gif",
-      "credits": {
-        "author": "Wilhelm Röntgen.",
-        "source": "[1]",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.gif"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Hand_mit_Ringen"
     },
     {
       "id": 14,
@@ -275,40 +122,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_Pond—Moonlight"
     },
     {
-      "id": 17,
-      "title": "San Francisco earthquake",
-      "category": "Nature",
-      "date": "1906-04-18",
-      "description": "Ruins of San Francisco after the 1906 earthquake and fires destroyed about 80% of the city.",
-      "photographer": "Arnold Genthe / unknown",
-      "image": "images/017-san-francisco-earthquake.jpg",
-      "credits": {
-        "author": "Chadwick, H. D",
-        "source": "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Post-and-Grant-Avenue-Look.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake"
-    },
-    {
-      "id": 18,
-      "title": "The Steerage",
-      "category": "Culture",
-      "date": "1907",
-      "description": "Alfred Stieglitz's photograph of passengers on a transatlantic liner, celebrated as one of the first modernist photographs.",
-      "photographer": "Alfred Stieglitz",
-      "image": "images/018-the-steerage.jpg",
-      "credits": {
-        "author": "Alfred Stieglitz",
-        "source": "DwGsXk0l3l7fkw at Google Cultural Institute, zoom level maximum",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Steerage"
-    },
-    {
       "id": 19,
       "title": "Breaker boys",
       "category": "Society",
@@ -360,108 +173,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Titanic"
     },
     {
-      "id": 22,
-      "title": "Woman Suffrage Procession",
-      "category": "Politics",
-      "date": "1913-03-03",
-      "description": "Thousands march in Washington the day before Woodrow Wilson's inauguration, a turning point in the fight for women's right to vote.",
-      "photographer": "Unknown photographer",
-      "image": "images/022-woman-suffrage-procession.jpg",
-      "credits": {
-        "author": "U. S. Information Agency",
-        "source": "https://catalog.archives.gov/id/24520426",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Woman_Suffrage_Procession_1913_opening.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Woman_Suffrage_Procession"
-    },
-    {
-      "id": 23,
-      "title": "Assassination of Franz Ferdinand (newspaper illustration)",
-      "category": "War & Conflict",
-      "date": "1914-06-28",
-      "description": "Achille Beltrame's 1914 newspaper illustration of the shooting of Archduke Franz Ferdinand and his wife Sophie in Sarajevo, the event that ignited the First World War. (An illustration, not a photograph.)",
-      "photographer": "Achille Beltrame (illustrator)",
-      "image": "images/023-arrest-after-the-assassination-of-franz-ferdinand.jpg",
-      "credits": {
-        "author": "Achille Beltrame",
-        "source": "Cropped version of Copertina della Domenica del Corriere Anno XVI n. 27 del 5-12.7.1914 illustrata da Achille Beltrame. File:Beltrame Sarajevo.jpg",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
-    },
-    {
-      "id": 24,
-      "title": "Shackleton's Endurance",
-      "category": "Nature",
-      "date": "1915",
-      "description": "Frank Hurley photographed Shackleton's ship Endurance in Antarctica before pack ice trapped and crushed her in 1915. All 28 men survived one of history's greatest rescues.",
-      "photographer": "Frank Hurley",
-      "image": "images/024-shackleton-s-endurance.jpg",
-      "credits": {
-        "author": "Frank Hurley",
-        "source": "State Library of New South Wales ON 26 -12",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
-    },
-    {
-      "id": 25,
-      "title": "Battle of the Somme",
-      "category": "War & Conflict",
-      "date": "1916",
-      "description": "British troops on the Somme, a battle in which over a million men were killed or wounded.",
-      "photographer": "Ernest Brooks / British official",
-      "image": "images/025-battle-of-the-somme.jpg",
-      "credits": {
-        "author": "Ivor Castle",
-        "source": "Library and Archives Canada does not allow free use of its copyrighted works. See Category:Images from Library and Archives Canada.",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Going_over_the_top_01.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Somme"
-    },
-    {
-      "id": 26,
-      "title": "July Days, Petrograd",
-      "category": "Politics",
-      "date": "1917-07-17",
-      "description": "Demonstrators scatter as troops open fire on Nevsky Prospect during the Russian Revolution.",
-      "photographer": "Viktor Bulla",
-      "image": "images/026-july-days-petrograd.jpg",
-      "credits": {
-        "author": "Viktor Bulla",
-        "source": "Originally: David King Collection/Tate Gallery/Scala Archives TG07452 Internet: \"From Tsar to U.S.S.R.: Russia's Chaotic Year of Revolution\". Figes, Orlando. National Geographic. October 25, 1917., on",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/July_Days"
-    },
-    {
-      "id": 27,
-      "title": "Cottingley Fairies",
-      "category": "Culture",
-      "date": "1917",
-      "description": "Two cousins faked photographs of fairies with paper cutouts, fooling Arthur Conan Doyle and many others for decades.",
-      "photographer": "Elsie Wright",
-      "image": "images/027-cottingley-fairies.jpg",
-      "credits": {
-        "author": "Elsie Wright (1901–1988)",
-        "source": "Scan of photographs",
-        "license": "PD-US",
-        "free_to_reuse": true,
-        "source_page": "https://en.wikipedia.org/wiki/File:Cottingley_Fairies_1.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Cottingley_Fairies"
-    },
-    {
       "id": 28,
       "title": "Lenin in Sverdlov Square",
       "category": "Politics",
@@ -482,16 +193,17 @@
       "id": 29,
       "title": "Albert Einstein",
       "category": "Science & Technology",
-      "date": "1921",
-      "description": "Portrait of Albert Einstein, the year he won the Nobel Prize in Physics.",
-      "photographer": "Ferdinand Schmutzer",
+      "date": "1951-03-14",
+      "description": "Tired of smiling for photographers on his 72nd birthday, Albert Einstein sticks out his tongue from the back seat of a car in Princeton. He liked the picture so much that he sent copies to his friends.",
+      "photographer": "Arthur Sasse",
       "image": "images/029-albert-einstein.jpg",
       "credits": {
-        "author": "Oren Jack Turner",
-        "source": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID cph.3b46036.This tag does not indicate the copyright status of the attached wo",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+        "author": "Arthur Sasse",
+        "source": "Your copy, images/einstein.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Arthur_Sasse",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein"
     },
@@ -530,56 +242,22 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Solvay_Conference"
     },
     {
-      "id": 32,
-      "title": "Wall Street Crash crowds",
-      "category": "Politics",
-      "date": "1929-10",
-      "description": "Crowds gather outside the New York Stock Exchange after the crash that began the Great Depression.",
-      "photographer": "Unknown photographer",
-      "image": "images/032-wall-street-crash-crowds.jpg",
-      "credits": {
-        "author": "US-gov",
-        "source": "From an SSA poster: http://www.ssa.gov/history/wallst.html (dead link) Archive: https://web.archive.org/web/20001214081300/http://www.ssa.gov/history/wallst.html",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929"
-    },
-    {
       "id": 33,
-      "title": "Gandhi's Salt March",
+      "title": "Gandhi and the Spinning Wheel",
       "category": "Politics",
-      "date": "1930-04",
-      "description": "Mahatma Gandhi leads the march to Dandi to protest the British salt tax, a landmark of nonviolent resistance.",
-      "photographer": "Unknown photographer",
-      "image": "images/033-gandhi-s-salt-march.jpg",
+      "date": "1946",
+      "description": "Mahatma Gandhi sits reading beside his spinning wheel, or charkha. He urged Indians to spin their own cloth instead of buying British textiles, and the wheel became a symbol of self-reliance and the fight for independence. LIFE photographer Margaret Bourke-White took the picture, which became famous after his assassination in 1948.",
+      "photographer": "Margaret Bourke-White / LIFE",
+      "image": "images/033-gandhi-and-the-spinning-wheel.jpg",
       "credits": {
-        "author": "Yann (talk)",
-        "source": "Scanned by Yann (talk).",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Salt_March"
-    },
-    {
-      "id": 34,
-      "title": "Behind the Gare Saint-Lazare",
-      "category": "Culture",
-      "date": "1932",
-      "description": "Henri Cartier-Bresson's man leaping over a puddle, the embodiment of his idea of the 'decisive moment'.",
-      "photographer": "Henri Cartier-Bresson",
-      "image": "images/034-behind-the-gare-saint-lazare.jpg",
-      "credits": {
-        "author": "Henri Cartier-Bresson/Magnum Photos",
-        "source": "https://collections.artsmia.org/art/4844/behind-the-gare-saint-lazare-henri-cartier-bresson",
-        "license": "Fair use",
+        "author": "Margaret Bourke-White / LIFE",
+        "source": "Your copy, images/ghandi.jpg; original source not recorded",
+        "license": "All rights reserved",
         "free_to_reuse": false,
-        "source_page": "https://en.wikipedia.org/wiki/File:Henri_Cartier-Bresson_-_Behind_the_Gare_Saint-Lazare,_1932.jpg",
-        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
+        "source_page": "https://time.com/3639043/gandhi-and-his-spinning-wheel-the-story-behind-an-iconic-photo",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
       },
-      "wikipedia": "https://en.wikipedia.org/wiki/Behind_the_Gare_Saint-Lazare"
+      "wikipedia": "https://en.wikipedia.org/wiki/Charkha_(spinning_wheel)"
     },
     {
       "id": 35,
@@ -616,23 +294,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_(thylacine)"
     },
     {
-      "id": 37,
-      "title": "Dust storm in Cimarron County",
-      "category": "Nature",
-      "date": "1936-04",
-      "description": "A farmer and his sons walk through a dust storm in Oklahoma. Arthur Rothstein's photo became the defining image of the Dust Bowl, an ecological disaster made worse by poor farming practices.",
-      "photographer": "Arthur Rothstein",
-      "image": "images/037-dust-storm-in-cimarron-county.jpg",
-      "credits": {
-        "author": "Arthur Rothstein",
-        "source": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsc.00241.This tag does not indicate the copyright status of the attached wo",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Dust_Bowl"
-    },
-    {
       "id": 38,
       "title": "Migrant Mother",
       "category": "Society",
@@ -648,23 +309,6 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Migrant_Mother"
-    },
-    {
-      "id": 39,
-      "title": "Jesse Owens at the Berlin Olympics",
-      "category": "Sports",
-      "date": "1936-08",
-      "description": "Jesse Owens won four gold medals in Berlin, undermining Nazi propaganda about racial superiority.",
-      "photographer": "Unknown photographer",
-      "image": "images/039-jesse-owens-at-the-berlin-olympics.jpg",
-      "credits": {
-        "author": "Acme News Photos",
-        "source": "source front back",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens"
     },
     {
       "id": 40,
@@ -719,57 +363,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Bloody_Saturday_(photograph)"
     },
     {
-      "id": 43,
-      "title": "Peace for our time",
-      "category": "Politics",
-      "date": "1938-09-30",
-      "description": "Neville Chamberlain waves the Munich Agreement on his return to Britain, less than a year before the Second World War began.",
-      "photographer": "Unknown photographer",
-      "image": "images/043-peace-for-our-time.jpg",
-      "credits": {
-        "author": "Ministry of Information official photographer",
-        "source": "This photograph D 2239 comes from the collections of the Imperial War Museums.",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:MunichAgreement.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Peace_for_our_time"
-    },
-    {
-      "id": 44,
-      "title": "The Roaring Lion",
-      "category": "Politics",
-      "date": "1941-12-30",
-      "description": "Yousuf Karsh's scowling portrait of Winston Churchill, reportedly made after Karsh took the cigar from his mouth.",
-      "photographer": "Yousuf Karsh",
-      "image": "images/044-the-roaring-lion.jpg",
-      "credits": {
-        "author": "Yousuf Karsh",
-        "source": "Flickr: Sir Winston Churchill",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Roaring_Lion_(photograph)"
-    },
-    {
-      "id": 45,
-      "title": "Moonrise, Hernandez, New Mexico",
-      "category": "Nature",
-      "date": "1941-11-01",
-      "description": "Ansel Adams's moon rising over a village and cemetery, one of the most celebrated landscape photographs.",
-      "photographer": "Ansel Adams",
-      "image": "images/045-moonrise-hernandez-new-mexico.jpg",
-      "credits": {
-        "author": "Ansel Adams",
-        "source": "Christies",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Moonrise,_Hernandez,_New_Mexico_(cropped).jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Moonrise,_Hernandez,_New_Mexico"
-    },
-    {
       "id": 46,
       "title": "The Tetons and the Snake River",
       "category": "Nature",
@@ -821,23 +414,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Into_the_Jaws_of_Death"
     },
     {
-      "id": 49,
-      "title": "The Magnificent Eleven",
-      "category": "War & Conflict",
-      "date": "1944-06-06",
-      "description": "Robert Capa's blurred surviving frames from the first wave on Omaha Beach.",
-      "photographer": "Robert Capa",
-      "image": "images/049-the-magnificent-eleven.png",
-      "credits": {
-        "author": "Robert Capa",
-        "source": "https://www.atlasgallery.com/exhibition/magnificent-11-robert-capa",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Normandy-June-6th-1944-US-troops-assault-Omaha-Beach-during-the-D-Day-landings.png"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Magnificent_Eleven"
-    },
-    {
       "id": 50,
       "title": "Yalta Conference",
       "category": "Politics",
@@ -853,23 +429,6 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Yalta_Conference"
-    },
-    {
-      "id": 51,
-      "title": "Raising the Flag on Iwo Jima",
-      "category": "War & Conflict",
-      "date": "1945-02-23",
-      "description": "Six US Marines raise the flag on Mount Suribachi. The photo won the Pulitzer Prize and became one of the most reproduced images ever.",
-      "photographer": "Joe Rosenthal",
-      "image": "images/051-raising-the-flag-on-iwo-jima.jpg",
-      "credits": {
-        "author": "Joe Rosenthal",
-        "source": "https://www.apnews.com/f00e1181d57a414a848ac96b772839fd direct link This file was derived from: Raising the Flag on Iwo Jima, larger.jpeg",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima"
     },
     {
       "id": 52,
@@ -957,57 +516,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/V-J_Day_in_Times_Square"
     },
     {
-      "id": 57,
-      "title": "Surrender of Japan",
-      "category": "War & Conflict",
-      "date": "1945-09-02",
-      "description": "Japanese officials sign the instrument of surrender aboard USS Missouri, formally ending the Second World War.",
-      "photographer": "US Army Signal Corps",
-      "image": "images/057-surrender-of-japan.jpg",
-      "credits": {
-        "author": "US Army Signal Corps",
-        "source": "Naval Historical Center Photo # SC 213700",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Surrender_of_Japan"
-    },
-    {
-      "id": 58,
-      "title": "First photo of Earth from space",
-      "category": "Science & Technology",
-      "date": "1946-10-24",
-      "description": "A camera on a captured V-2 rocket launched from New Mexico took the first photographs of Earth from space.",
-      "photographer": "US Army / Applied Physics Laboratory",
-      "image": "images/058-first-photo-of-earth-from-space.jpg",
-      "credits": {
-        "author": "U.S. Army",
-        "source": "White Sands Missile Range/Applied Physics Laboratory [1] https://chaoglobal.wordpress.com/2015/03/01/nasa-15/",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/V-2_No._13"
-    },
-    {
-      "id": 59,
-      "title": "Proclamation of the People's Republic of China",
-      "category": "Politics",
-      "date": "1949-10-01",
-      "description": "Mao Zedong proclaims the founding of the People's Republic of China in Tiananmen Square.",
-      "photographer": "Hou Bo",
-      "image": "images/059-proclamation-of-the-people-s-republic-of-china.jpg",
-      "credits": {
-        "author": "Orihara1",
-        "source": "Own work",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Mao_Proclaiming_New_China.JPG"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Proclamation_of_the_People's_Republic_of_China"
-    },
-    {
       "id": 60,
       "title": "Dalí Atomicus",
       "category": "Culture",
@@ -1023,40 +531,6 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:Dal%C3%AD_Atomicus_(final_version).jpg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Dalí_Atomicus"
-    },
-    {
-      "id": 61,
-      "title": "Photo 51",
-      "category": "Science & Technology",
-      "date": "1952-05",
-      "description": "Rosalind Franklin and Raymond Gosling's X-ray diffraction image that revealed the double-helix structure of DNA.",
-      "photographer": "Raymond Gosling / Rosalind Franklin",
-      "image": "images/061-photo-51.jpg",
-      "credits": {
-        "author": "Raymond Gosling",
-        "source": "King's College London Archives: KDBP1/1/867. Taken from \"The double helix: “Photo 51” revisited\" by Thoru Pederson (https://doi.org/10.1096/fj.202000119)",
-        "license": "PD",
-        "free_to_reuse": true,
-        "source_page": "https://en.wikipedia.org/wiki/File:Photo_51_x-ray_diffraction_image.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Photo_51"
-    },
-    {
-      "id": 62,
-      "title": "Edmund Hillary and Tenzing Norgay",
-      "category": "Nature",
-      "date": "1953-05-29",
-      "description": "Hillary and Tenzing after making the first confirmed ascent of Mount Everest on 29 May 1953.",
-      "photographer": "Unknown photographer",
-      "image": "images/062-edmund-hillary-and-tenzing-norgay.jpg",
-      "credits": {
-        "author": "Jamling Tenzing Norgay",
-        "source": "http://www.tenzing-norgay-trekking.de",
-        "license": "CC BY-SA 3.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
     },
     {
       "id": 63,
@@ -1142,40 +616,6 @@
         "source_page": "https://en.wikipedia.org/wiki/File:Leap_into_Freedom.jpeg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Conrad_Schumann"
-    },
-    {
-      "id": 68,
-      "title": "Yuri Gagarin",
-      "category": "Science & Technology",
-      "date": "1961",
-      "description": "Yuri Gagarin, the first human in space, orbited Earth on 12 April 1961.",
-      "photographer": "Unknown photographer",
-      "image": "images/068-yuri-gagarin.jpg",
-      "credits": {
-        "author": "Александр Моклецов / СовИнформБюро",
-        "source": "Мигулин С. И. К 80-летию со дня рождения первого космонавта Земли Ю.А. Гагарина. Министерство обороны Российской Федерации., РИА Новости Медиабанк",
-        "license": "CC BY 4.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
-    },
-    {
-      "id": 69,
-      "title": "Cuban Missile Crisis reconnaissance",
-      "category": "Politics",
-      "date": "1962-10-14",
-      "description": "U-2 spy plane images of Soviet missile sites in Cuba brought the world close to nuclear war.",
-      "photographer": "US Air Force / CIA",
-      "image": "images/069-cuban-missile-crisis-reconnaissance.jpg",
-      "credits": {
-        "author": "see above",
-        "source": "National Archives.gov",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Cuban_missiles.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
     },
     {
       "id": 70,
@@ -1348,58 +788,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Apollo_11"
     },
     {
-      "id": 80,
-      "title": "Woodstock",
-      "category": "Entertainment",
-      "date": "1969-08",
-      "description": "The crowd fills a natural amphitheatre in front of the stage: nearly half a million people gathered on a New York farm, defining the counterculture era.",
-      "photographer": "Derek Redmond and Paul Campbell",
-      "image": "images/080-woodstock.jpg",
-      "credits": {
-        "author": "Derek Redmond and Paul Campbell",
-        "source": "Own work",
-        "license": "CC BY-SA 3.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Woodstock_redmond_stage.JPG"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Woodstock"
-    },
-    {
-      "id": 81,
-      "title": "Kent State shootings",
-      "category": "Politics",
-      "date": "1970-05-04",
-      "description": "Mary Ann Vecchio kneels over the body of student Jeffrey Miller after Ohio National Guardsmen fired on anti-war protesters.",
-      "photographer": "John Filo",
-      "image": "images/081-kent-state-shootings.jpg",
-      "credits": {
-        "author": "John Filo",
-        "source": "© 1970 Valley News-Dispatch, immediate source",
-        "license": "Fair use",
-        "free_to_reuse": false,
-        "source_page": "https://en.wikipedia.org/wiki/File:Kent_State_massacre.jpg",
-        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Kent_State_shootings"
-    },
-    {
-      "id": 82,
-      "title": "Pelé",
-      "category": "Sports",
-      "date": "c. 1970",
-      "description": "Pelé, the only player to win three World Cups (1958, 1962, 1970), in Brazil's colors.",
-      "photographer": "Unknown photographer",
-      "image": "images/082-pele.jpg",
-      "credits": {
-        "author": "Unknown author",
-        "source": "El Gráfico",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Pelé"
-    },
-    {
       "id": 83,
       "title": "Elvis meets Nixon",
       "category": "Entertainment",
@@ -1451,40 +839,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/The_Blue_Marble"
     },
     {
-      "id": 86,
-      "title": "Operation Frequent Wind",
-      "category": "War & Conflict",
-      "date": "1975-04-29",
-      "description": "USS Blue Ridge lowers a boat to rescue refugees during the final evacuation of Saigon in April 1975, as the Vietnam War ended.",
-      "photographer": "US Navy",
-      "image": "images/086-operation-frequent-wind.jpg",
-      "credits": {
-        "author": "PH2 Tom Dougherty",
-        "source": "https://www-fold3-com.wikipedialibrary.idm.oclc.org/image/304723460",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:USS_Blue_Ridge_lowers_boat_to_assist_in_refugee_evacuation.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Hubert_van_Es"
-    },
-    {
-      "id": 87,
-      "title": "Nadia Comăneci's perfect 10",
-      "category": "Sports",
-      "date": "1976-07",
-      "description": "Fourteen-year-old Nadia Comăneci scored the first perfect 10 in Olympic gymnastics in Montreal.",
-      "photographer": "Unknown photographer",
-      "image": "images/087-nadia-comaneci-s-perfect-10.jpg",
-      "credits": {
-        "author": "Unknown (agerpres archives)",
-        "source": "[1] [2]",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_1976.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci"
-    },
-    {
       "id": 88,
       "title": "Hector Pieterson, Soweto uprising",
       "category": "Politics",
@@ -1500,40 +854,6 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:Mbuyisa_Makhubu_carries_Hector_Pieterson_at_Soweto_Uprising.jpg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Hector_Pieterson"
-    },
-    {
-      "id": 89,
-      "title": "Miracle on Ice",
-      "category": "Sports",
-      "date": "1980-02-22",
-      "description": "US amateurs beat the Soviet Union's dominant team at the Lake Placid Winter Olympics in a Cold War sporting upset.",
-      "photographer": "Unknown photographer",
-      "image": "images/089-miracle-on-ice.jpg",
-      "credits": {
-        "author": "Henry Zbyszynski",
-        "source": "https://www.flickr.com/photos/hankzby/4380451728",
-        "license": "CC BY 2.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:USA_-_Soviet_Union_1980_match.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Miracle_on_Ice"
-    },
-    {
-      "id": 90,
-      "title": "Mount St. Helens eruption",
-      "category": "Nature",
-      "date": "1980-05-18",
-      "description": "The deadliest volcanic eruption in US history blew away the mountain's north face.",
-      "photographer": "Austin Post / USGS",
-      "image": "images/090-mount-st-helens-eruption.jpg",
-      "credits": {
-        "author": "Austin Post",
-        "source": "Huge tif converted to jpeg and caption from USGS Mount St. Helens, Washington May 18, 1980 Eruption Images",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
     },
     {
       "id": 91,
@@ -1552,41 +872,6 @@
         "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Afghan_Girl"
-    },
-    {
-      "id": 92,
-      "title": "Omayra Sánchez",
-      "category": "Nature",
-      "date": "1985-11",
-      "description": "A 13-year-old trapped in debris after the Nevado del Ruiz eruption in Colombia; the image exposed failures in disaster response.",
-      "photographer": "Frank Fournier",
-      "image": "images/092-omayra-sanchez.jpg",
-      "credits": {
-        "author": "Frank Fournier",
-        "source": "Frank Fournier, Contact Press Images; taken from [1]",
-        "license": "Fair use",
-        "free_to_reuse": false,
-        "source_page": "https://en.wikipedia.org/wiki/File:Omayra_Sanchez.jpg",
-        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Omayra_Sánchez"
-    },
-    {
-      "id": 93,
-      "title": "Live Aid",
-      "category": "Entertainment",
-      "date": "1985-07-13",
-      "description": "Led Zeppelin's surviving members on stage at JFK Stadium in Philadelphia during Live Aid, the global concert for Ethiopian famine relief watched by about 1.9 billion people.",
-      "photographer": "Unknown photographer",
-      "image": "images/093-live-aid.jpg",
-      "credits": {
-        "author": "Squelle",
-        "source": "Own work",
-        "license": "CC BY-SA 3.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Live_Aid_at_JFK_Stadium,_Philadelphia,_PA.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Live_Aid"
     },
     {
       "id": 94,
@@ -1663,14 +948,15 @@
       "category": "Politics",
       "date": "1989-11-09",
       "description": "Berliners climb the Wall at the Brandenburg Gate as the border opens, signaling the end of the Cold War.",
-      "photographer": "Unknown photographer",
+      "photographer": "Not confirmed",
       "image": "images/098-fall-of-the-berlin-wall.jpg",
       "credits": {
-        "author": "Unknown photographer, Reproduction by Lear 21 at English Wikipedia.",
-        "source": "Original photo by unknown author. Reproduction from public documentation/memorial by Lear 21 at English Wikipedia.",
-        "license": "CC BY-SA 3.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+        "author": "Not confirmed",
+        "source": "Your copy, images/berlin-wall.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
     },
@@ -1678,53 +964,19 @@
       "id": 99,
       "title": "Nelson Mandela",
       "category": "Politics",
-      "date": "1994",
-      "description": "Released in 1990 after 27 years in prison, Nelson Mandela became South Africa's first Black president in 1994, ending apartheid.",
-      "photographer": "Unknown photographer",
+      "date": "1990-02-11",
+      "description": "Nelson Mandela raises his fist beside his wife Winnie as he walks free after 27 years in prison. Four years later he became South Africa's first Black president, ending apartheid.",
+      "photographer": "Not confirmed",
       "image": "images/099-nelson-mandela.jpg",
       "credits": {
-        "author": "Kingkongphoto & www.celebrity-photos.com from Laurel",
-        "source": "Flickr: NELSON MANDELA",
-        "license": "CC BY-SA 2.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+        "author": "Not confirmed",
+        "source": "Your copy, images/nelson-mandela.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.sahistory.org.za/content/nelson-mandela-released-prison-11-february-1990",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela"
-    },
-    {
-      "id": 100,
-      "title": "Pale Blue Dot",
-      "category": "Science & Technology",
-      "date": "1990-02-14",
-      "description": "Voyager 1 photographed Earth from 6 billion km away as a speck in a sunbeam, which inspired Carl Sagan's famous reflection.",
-      "photographer": "NASA / JPL",
-      "image": "images/100-pale-blue-dot.png",
-      "credits": {
-        "author": "Voyager 1",
-        "source": "http://visibleearth.nasa.gov/view.php?id=52392https://photojournal.jpl.nasa.gov/catalog/PIA00452",
-        "license": "Public domain",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Pale_Blue_Dot"
-    },
-    {
-      "id": 101,
-      "title": "Les Horribles Cernettes",
-      "category": "Science & Technology",
-      "date": "1992",
-      "description": "A CERN parody band's photo is widely cited as the first photograph uploaded to the World Wide Web.",
-      "photographer": "Silvano de Gennaro",
-      "image": "images/101-les-horribles-cernettes.jpg",
-      "credits": {
-        "author": "Silvano de Gennaro",
-        "source": "http://musiclub.web.cern.ch/MusiClub/bands/cernettes/firstband.html (Wayback Machine archive) (WebCite mirror)",
-        "license": "Fair use",
-        "free_to_reuse": false,
-        "source_page": "https://en.wikipedia.org/wiki/File:Les_Horribles_Cernettes_in_1992.jpg",
-        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Les_Horribles_Cernettes"
     },
     {
       "id": 102,
@@ -1766,7 +1018,7 @@
       "title": "The Falling Man",
       "category": "Society",
       "date": "2001-09-11",
-      "description": "A man falls from the World Trade Center's North Tower, one of the most haunting images of 9/11.",
+      "description": "“It’s a very quiet photograph,” says Drew, who photographed more than half a dozen people plummeting from the World Trade Centre that day. This figure appears to have accepted his fate. He plummets head-first down the frame, on a perfect trajectory between the North Tower to the left, and South in the bright background to the right.",
       "photographer": "Richard Drew",
       "image": "images/104-the-falling-man.jpg",
       "credits": {
@@ -1778,24 +1030,6 @@
         "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
       },
       "wikipedia": "https://en.wikipedia.org/wiki/The_Falling_Man"
-    },
-    {
-      "id": 105,
-      "title": "Raising the Flag at Ground Zero",
-      "category": "Society",
-      "date": "2001-09-11",
-      "description": "Firefighters raise the US flag over the rubble of the World Trade Center.",
-      "photographer": "Thomas E. Franklin",
-      "image": "images/105-raising-the-flag-at-ground-zero.jpg",
-      "credits": {
-        "author": "Thomas E. Franklin",
-        "source": "Photograph by Thomas E. Franklin, copyright The Record.Originally downloaded from http://www.mfis.org/ground_zero.htm; the North Jersey Media Group Foundation hosts the website devoted to the image at",
-        "license": "Fair use",
-        "free_to_reuse": false,
-        "source_page": "https://en.wikipedia.org/wiki/File:Ground_Zero_Spirit.jpg",
-        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/Raising_the_Flag_at_Ground_Zero"
     },
     {
       "id": 106,
@@ -1884,20 +1118,21 @@
     },
     {
       "id": 111,
-      "title": "Tahrir Square protests",
+      "title": "Arab Spring protests",
       "category": "Politics",
-      "date": "2011-02",
-      "description": "Crowds fill Cairo's Tahrir Square during the Egyptian revolution of the Arab Spring.",
-      "photographer": "Unknown photographer",
-      "image": "images/111-tahrir-square-protests.jpg",
+      "date": "2011-02-01",
+      "description": "A vast crowd fills Cairo's Tahrir Square to demand that President Hosni Mubarak step down. The Arab Spring had begun in Tunisia weeks earlier and spread across the Middle East and North Africa. Mubarak resigned ten days after this photo.",
+      "photographer": "Amr Abdallah Dalsh / Reuters",
+      "image": "images/111-arab-spring-protests.jpg",
       "credits": {
-        "author": "Mona",
-        "source": "Feb8-3:34pm",
-        "license": "CC BY 2.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_during_8_February_2011.jpg"
+        "author": "Amr Abdallah Dalsh / Reuters",
+        "source": "Your copy, images/111-arab-spring-protests.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Arab_Spring",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
       },
-      "wikipedia": "https://en.wikipedia.org/wiki/Egyptian_revolution_of_2011"
+      "wikipedia": "https://en.wikipedia.org/wiki/Arab_Spring"
     },
     {
       "id": 112,
@@ -1939,34 +1174,17 @@
       "category": "Society",
       "date": "2015-09-02",
       "description": "The body of a Syrian toddler on a Turkish beach turned the world's attention to the refugee crisis.",
-      "photographer": "Nilüfer Demir",
+      "photographer": "Nilüfer Demir / DHA",
       "image": "images/114-alan-kurdi.jpg",
       "credits": {
-        "author": "Nilüfer Demir from DHA Agency (Turkey)",
-        "source": "Original publication: Published in many sources Immediate source: http://www.rewanbej.com/cima-min-weneye-alan-wesand-peter-bouckaert.html (Dead Link)",
-        "license": "Fair use",
+        "author": "Nilüfer Demir / DHA",
+        "source": "Your copy, images/alan.avif; original source not recorded",
+        "license": "All rights reserved",
         "free_to_reuse": false,
-        "source_page": "https://en.wikipedia.org/wiki/File:Alan_Kurdi_lifeless_body.jpg",
-        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
+        "source_page": "https://en.wikipedia.org/wiki/Death_of_Alan_Kurdi",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Death_of_Alan_Kurdi"
-    },
-    {
-      "id": 115,
-      "title": "School Strike for Climate",
-      "category": "Society",
-      "date": "2018-08",
-      "description": "Greta Thunberg's solo protest outside Sweden's parliament grew into a global youth climate movement.",
-      "photographer": "Anders Hellberg",
-      "image": "images/115-school-strike-for-climate.jpg",
-      "credits": {
-        "author": "Anders Hellberg",
-        "source": "Own work",
-        "license": "CC BY-SA 4.0",
-        "free_to_reuse": true,
-        "source_page": "https://commons.wikimedia.org/wiki/File:Greta_Thunberg_4.jpg"
-      },
-      "wikipedia": "https://en.wikipedia.org/wiki/School_Strike_for_Climate"
     },
     {
       "id": 116,
@@ -2035,6 +1253,1260 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg"
       },
       "wikipedia": "https://en.wikipedia.org/wiki/Webb's_First_Deep_Field"
+    },
+    {
+      "id": 120,
+      "title": "Tesla in his Colorado Springs lab",
+      "category": "Science & Technology",
+      "date": "1899-12",
+      "description": "Nikola Tesla appears to read calmly beneath giant arcs of electricity. It is a double exposure: the sparks and the seated inventor were photographed separately as publicity for his experiments.",
+      "photographer": "Dickenson V. Alley",
+      "image": "images/120-tesla-in-his-colorado-springs-lab.jpg",
+      "credits": {
+        "author": "Dickenson V. Alley",
+        "source": "https://wellcomeimages.org/indexplus/obf_images/4c/6e/da5709a57832dbbb048ba4a17fe6.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0014782.html Wellcome Collection gallery (2018-03-31): https",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782_-_restoration2.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+    },
+    {
+      "id": 121,
+      "title": "Last photographed wild Barbary lion",
+      "category": "Nature",
+      "date": "1925",
+      "description": "A lone Barbary lion in Morocco's Atlas Mountains, seen from a plane on the Casablanca-Dakar route. It is the last known photograph of the subspecies in the wild.",
+      "photographer": "Marcelin Flandrin",
+      "image": "images/121-last-wild-barbary-lion.jpg",
+      "credits": {
+        "author": "Marcelin Flandrin",
+        "source": "Black, Simon A. (April 3, 2013) Examining the Extinction of the Barbary Lion and Its Implications for Felid Conservation doi:10.1371/journal.pone.0060174",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wild_Barbary_lion_in_1925.tif"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Barbary_lion"
+    },
+    {
+      "id": 122,
+      "title": "Bonnie and Clyde",
+      "category": "Society",
+      "date": "1933",
+      "description": "Bonnie Parker and Clyde Barrow clown for the camera. Police found the gang's undeveloped film at a hideout in Joplin, Missouri, and the pictures made the outlaws famous.",
+      "photographer": "Attributed to Buck Barrow",
+      "image": "images/122-bonnie-and-clyde.jpg",
+      "credits": {
+        "author": "Probably Buck Barrow, Clyde's brother. Published by the Joplin Globe, on Thursday, April 12, 1934, page 7.",
+        "source": "https://www.rollingstone.com/culture/culture-news/the-crime-book-what-we-learned-from-giant-history-of-true-crime-194477/",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bonnie_and_Clyde_fooling_around_Getty_514872400.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Bonnie_and_Clyde"
+    },
+    {
+      "id": 123,
+      "title": "Loch Ness Monster: the Surgeon's Photograph",
+      "category": "Culture",
+      "date": "1934-04-21",
+      "description": "For decades the best-known evidence for the Loch Ness Monster. It was later revealed as a hoax made with a toy submarine fitted with a sculpted head and neck.",
+      "photographer": "Marmaduke Wetherell and accomplices; published under Robert Kenneth Wilson's name",
+      "image": "images/123-loch-ness-monster-surgeon-s-photograph.jpg",
+      "credits": {
+        "author": "M. A. Wetherell",
+        "source": "[1], [2]",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Loch_Ness_Monster_Surgeon%27s_photograph.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Loch_Ness_Monster"
+    },
+    {
+      "id": 124,
+      "title": "Jesse Owens' gold-medal ceremony",
+      "category": "Sports",
+      "date": "1936-08",
+      "description": "Jesse Owens salutes from the top of the podium after winning a sprint final at the Berlin Olympics. Martinus Osendarp of the Netherlands, who took bronze, stands in front of him and a fellow American, who took silver, stands behind. Owens won four gold medals in front of Hitler's regime.",
+      "photographer": "Not confirmed",
+      "image": "images/124-jesse-owens-gold-medal-ceremony.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy, images/jesse.webp; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Jesse_Owens",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens"
+    },
+    {
+      "id": 125,
+      "title": "Roger Bannister's four-minute mile",
+      "category": "Sports",
+      "date": "1954-05-06",
+      "description": "Medical student Roger Bannister runs the first mile under four minutes, finishing in 3:59.4 at Oxford's Iffley Road track.",
+      "photographer": "Unknown photographer",
+      "image": "images/125-roger-bannister-s-four-minute-mile.jpg",
+      "credits": {
+        "author": "Unknown author",
+        "source": "Los Angeles Daily News",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Roger_Bannister_1954.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Roger_Bannister"
+    },
+    {
+      "id": 127,
+      "title": "Harold Whittles hears for the first time",
+      "category": "Society",
+      "date": "c. 1974",
+      "description": "A deaf boy's eyes widen at the instant a doctor switches on his hearing aid and he hears sound for the first time.",
+      "photographer": "Jack Bradley",
+      "image": "images/127-harold-whittles-hears-for-the-first-time.jpg",
+      "credits": {
+        "author": "Джек Бредли (Jack Bradley)",
+        "source": "https://www.facebook.com/photo.php?fbid=2304642726275948&id=565581306848774&set=a.641226715950899",
+        "license": "Unverified (labelled CC0 on Commons)",
+        "free_to_reuse": false,
+        "source_page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%80%D0%BE%D0%BB%D1%8C%D0%B4_%D0%A3%D0%B8%D1%82%D1%82%D0%BB%D0%B5%D1%81.jpg",
+        "usage_note": "The CC0 label was added by an uploader who does not appear to be the photographer. Treat as copyrighted until the rights holder confirms."
+      },
+      "wikipedia": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%80%D0%BE%D0%BB%D1%8C%D0%B4_%D0%A3%D0%B8%D1%82%D1%82%D0%BB%D0%B5%D1%81.jpg"
+    },
+    {
+      "id": 128,
+      "title": "Bruce McCandless untethered in space",
+      "category": "Science & Technology",
+      "date": "1984-02",
+      "description": "NASA astronaut Bruce McCandless II floats free above Earth on mission STS-41-B, using a jet-powered backpack to make the first untethered spacewalk.",
+      "photographer": "NASA",
+      "image": "images/128-bruce-mccandless-untethered-in-space.jpg",
+      "credits": {
+        "author": "NASA",
+        "source": "grin.hq.nasa.gov at the Wayback Machine (archived 2001-02-23)",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Bruce_McCandless_II"
+    },
+    {
+      "id": 129,
+      "title": "Michael Jackson makes Grammy history",
+      "category": "Entertainment",
+      "date": "1984-02-28",
+      "description": "Michael Jackson holds an armful of trophies after winning a record eight Grammys in one night, most of them for Thriller.",
+      "photographer": "United Press International",
+      "image": "images/129-michael-jackson-at-the-grammys.jpg",
+      "credits": {
+        "author": "United Press International",
+        "source": "[1], [2], [3]",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_with_Grammy_Awards_in_1984.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/26th_Annual_Grammy_Awards"
+    },
+    {
+      "id": 131,
+      "title": "Mandela and the Springbok captain",
+      "category": "Sports",
+      "date": "1995-06-24",
+      "description": "Nelson Mandela, wearing a Springbok cap and jersey, congratulates captain Francois Pienaar on winning the Rugby World Cup, a defining image of post-apartheid South Africa.",
+      "photographer": "Not confirmed (possibly Jean-Pierre Muller / AFP)",
+      "image": "images/131-mandela-and-the-springbok-captain.jpg",
+      "credits": {
+        "author": "Not confirmed (possibly Jean-Pierre Muller / AFP via Getty Images)",
+        "source": "Your copy in public/photos/springbok.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.gettyimages.co.uk/detail/news-photo/picture-taken-on-june-24-1995-at-johannesburg-showing-south-news-photo/1156815188",
+        "usage_note": "Copyrighted press photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/1995_Rugby_World_Cup_final"
+    },
+    {
+      "id": 132,
+      "title": "September 11 attacks",
+      "category": "Society",
+      "date": "2001-09-11",
+      "description": "Smoke pours from the twin towers of the World Trade Center in New York after hijacked planes struck both buildings. Nearly 3,000 people were killed in the attacks that day.",
+      "photographer": "Not confirmed",
+      "image": "images/132-september-11-attacks.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy, images/911.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/September_11_attacks",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/September_11_attacks"
+    },
+    {
+      "id": 134,
+      "title": "Toppling of Saddam Hussein's statue",
+      "category": "War & Conflict",
+      "date": "2003-04-09",
+      "description": "A US Marine watches as the statue of Saddam Hussein falls in Baghdad's Firdos Square, the image that came to stand for the collapse of his regime.",
+      "photographer": "Goran Tomasevic / Reuters (attribution to confirm)",
+      "image": "images/134-toppling-of-saddam-hussein-s-statue.jpg",
+      "credits": {
+        "author": "Goran Tomasevic / Reuters (attribution to confirm)",
+        "source": "Your copy in public/photos/iraq.webp; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://patrickwitty.substack.com/p/the-toppling-of-saddams-statue-act-c70",
+        "usage_note": "Copyrighted press photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Saddam_Hussein_statue_destruction"
+    },
+    {
+      "id": 135,
+      "title": "West Bank separation wall",
+      "category": "Politics",
+      "date": "2004-08",
+      "description": "Palestinian children run towards the separation barrier Israel was building in the West Bank. In July 2004 the International Court of Justice had advised that its route inside the territory was illegal.",
+      "photographer": "Justin McIntosh",
+      "image": "images/135-west-bank-separation-wall.jpg",
+      "credits": {
+        "author": "Justin McIntosh",
+        "source": "Own work Original image Image:Palestine occupation63.jpg",
+        "license": "CC BY 2.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Palestinian_children_and_Israeli_wall.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/West_Bank_barrier"
+    },
+    {
+      "id": 136,
+      "title": "Large Hadron Collider",
+      "category": "Science & Technology",
+      "date": "2005-11-04",
+      "description": "Eight giant magnets ring the ATLAS detector during its construction at CERN, dwarfing the worker below. The Large Hadron Collider first ran in 2008, and in 2012 ATLAS helped discover the Higgs boson.",
+      "photographer": "Maximilien Brice / CERN",
+      "image": "images/136-large-hadron-collider.jpg",
+      "credits": {
+        "author": "Maximilien Brice, CERN",
+        "source": "https://cds.cern.ch/record/910381, Archive",
+        "license": "CC BY 4.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Installing_the_ATLAS_Calorimeter_-_edit1.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+    },
+    {
+      "id": 137,
+      "title": "2008 financial crisis",
+      "category": "Politics",
+      "date": "2008-09-15",
+      "description": "The Lehman Brothers headquarters in New York on the day the bank filed the largest bankruptcy in US history, turning a mortgage crisis into a global one.",
+      "photographer": "Robert Scoble",
+      "image": "images/137-2008-financial-crisis.jpg",
+      "credits": {
+        "author": "Robert Scoble",
+        "source": "Lehman Brothers Headquarters on Bankruptcy Day",
+        "license": "CC BY 2.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/2008_financial_crisis"
+    },
+    {
+      "id": 138,
+      "title": "Haiti earthquake",
+      "category": "Nature",
+      "date": "2010-01-13",
+      "description": "Haiti's National Palace lies crushed the day after a magnitude 7.0 earthquake devastated Port-au-Prince and killed well over 100,000 people.",
+      "photographer": "Logan Abassi / UNDP",
+      "image": "images/138-haiti-earthquake.jpg",
+      "credits": {
+        "author": "Logan Abassi / UNDP Global",
+        "source": "United Nations Development Programme, originally posted to Flickr as Haiti Earthquake",
+        "license": "CC BY 2.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Haitian_national_palace_earthquake.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/2010_Haiti_earthquake"
+    },
+    {
+      "id": 140,
+      "title": "Eyjafjallajökull eruption",
+      "category": "Nature",
+      "date": "2010-04",
+      "description": "Iceland's Eyjafjallajökull volcano erupts. Its ash cloud closed much of Europe's airspace for days.",
+      "photographer": "Terje Sørgjerd",
+      "image": "images/140-eyjafjallajokull-eruption.jpg",
+      "credits": {
+        "author": "Terje Sørgjerd",
+        "source": "Terje Sørgjerd",
+        "license": "CC BY-SA 3.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Eyjafjallaj%C3%B6kull_by_Terje_S%C3%B8rgjerd.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallajökull"
+    },
+    {
+      "id": 141,
+      "title": "Aesha Mohammadzai",
+      "category": "Society",
+      "date": "2010-08-09",
+      "description": "Jodi Bieber's portrait of an 18-year-old Afghan woman whose nose and ears were cut off after she fled abusive in-laws. It ran on the cover of Time and won World Press Photo of the Year.",
+      "photographer": "Jodi Bieber",
+      "image": "images/141-aesha-mohammadzai.jpg",
+      "credits": {
+        "author": "Jodi Bieber",
+        "source": "English Wikipedia",
+        "license": "Fair use",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/File:Bibi_Aisha_Cover_of_Time.jpg",
+        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Bibi_Aisha"
+    },
+    {
+      "id": 143,
+      "title": "Dwyane Wade and LeBron James",
+      "category": "Sports",
+      "date": "2010-12-18",
+      "description": "Dwyane Wade and LeBron James together for the Miami Heat in their first season as teammates, the start of a run to four straight NBA Finals.",
+      "photographer": "Keith Allison",
+      "image": "images/143-dwyane-wade-and-lebron-james.jpg",
+      "credits": {
+        "author": "Keith Allison from Owings Mills, USA",
+        "source": "LeBron James and Dwyane Wade",
+        "license": "CC BY-SA 2.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:LeBron_DWade.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Dwyane_Wade"
+    },
+    {
+      "id": 144,
+      "title": "Fukushima disaster",
+      "category": "Science & Technology",
+      "date": "2011-03-15",
+      "description": "The wrecked Unit 3 building at Fukushima Daiichi after a hydrogen explosion. The 11 March earthquake and tsunami had knocked out the plant's cooling, causing three meltdowns.",
+      "photographer": "Agency for Natural Resources and Energy, Japan",
+      "image": "images/144-fukushima-disaster.jpg",
+      "credits": {
+        "author": "資源エネルギー庁",
+        "source": "https://www.enecho.meti.go.jp/about/special/johoteikyo/fukushima2021_02.html",
+        "license": "CC BY 4.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Appearance_of_Fukushima_I_Nuclear_Power_Plant_Unit_3_after_the_explosion_20110315.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident"
+    },
+    {
+      "id": 145,
+      "title": "Costa Concordia",
+      "category": "Society",
+      "date": "2012-01",
+      "description": "The cruise ship Costa Concordia lies on its side off the Italian island of Giglio after striking rocks on 13 January 2012. Thirty-two people died, and the captain was jailed for abandoning ship.",
+      "photographer": "AFP (photographer not confirmed)",
+      "image": "images/145-costa-concordia.jpg",
+      "credits": {
+        "author": "AFP (photographer not confirmed)",
+        "source": "Your copy, images/costa.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Costa_Concordia_disaster",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Costa_Concordia_disaster"
+    },
+    {
+      "id": 147,
+      "title": "Sandy Hook",
+      "category": "Society",
+      "date": "2012-12-14",
+      "description": "Police lead a line of children away from Sandy Hook Elementary School in Newtown, Connecticut, after a gunman killed 20 children and six staff members.",
+      "photographer": "Shannon Hicks / Newtown Bee",
+      "image": "images/147-sandy-hook.jpg",
+      "credits": {
+        "author": "Shannon Hicks / Newtown Bee",
+        "source": "Your copy, images/sandy-hook.webp; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://time.com/3449676/the-story-behind-the-iconic-photograph-from-sandy-hook",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
+    },
+    {
+      "id": 148,
+      "title": "A Final Embrace (Rana Plaza)",
+      "category": "Society",
+      "date": "2013-04-25",
+      "description": "Two victims hold each other in the rubble of Rana Plaza, a garment factory building near Dhaka whose collapse killed more than 1,100 people and exposed the human cost of cheap clothing.",
+      "photographer": "Taslima Akhter",
+      "image": "images/148-a-final-embrace-rana-plaza.jpg",
+      "credits": {
+        "author": "Taslima Akhter",
+        "source": "English Wikipedia",
+        "license": "Fair use",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/File:Final_Embrace.jpg",
+        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Embrace"
+    },
+    {
+      "id": 150,
+      "title": "Call Me Caitlyn",
+      "category": "Culture",
+      "date": "2015-07",
+      "description": "Annie Leibovitz's Vanity Fair cover introduced Caitlyn Jenner to the world and became a landmark in transgender visibility.",
+      "photographer": "Annie Leibovitz",
+      "image": "images/150-call-me-caitlyn.jpg",
+      "credits": {
+        "author": "Annie Leibovitz",
+        "source": "English Wikipedia",
+        "license": "Fair use",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/File:VanityFairJuly2015.jpg",
+        "usage_note": "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Caitlyn_Jenner"
+    },
+    {
+      "id": 151,
+      "title": "Brexit bus",
+      "category": "Politics",
+      "date": "2016",
+      "description": "The Vote Leave campaign bus and its disputed claim that the UK sent the EU £350 million a week, which became the symbol of the 2016 referendum.",
+      "photographer": "Not confirmed",
+      "image": "images/151-brexit-bus.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy, images/brexit-bus.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Vote_Leave_bus",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Vote_Leave_bus"
+    },
+    {
+      "id": 152,
+      "title": "Usain Bolt smiles in Rio",
+      "category": "Sports",
+      "date": "2016-08-14",
+      "description": "Usain Bolt grins across at his rivals while winning his 100 metres semi-final at the Rio Olympics. He took a third straight gold in the final that night.",
+      "photographer": "Not confirmed (Cameron Spencer / Getty Images or Kai Pfaffenbach / Reuters)",
+      "image": "images/152-usain-bolt-smiles-in-rio.jpg",
+      "credits": {
+        "author": "Not confirmed (Cameron Spencer / Getty Images or Kai Pfaffenbach / Reuters; both took near-identical frames)",
+        "source": "Your copy in public/photos/bolt.webp; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.npr.org/sections/thetorch/2016/08/15/490091457/how-an-olympics-photographer-captured-usain-bolts-cheeky-grin",
+        "usage_note": "Copyrighted press photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Usain_Bolt"
+    },
+    {
+      "id": 154,
+      "title": "Charlottesville",
+      "category": "Politics",
+      "date": "2017-08-12",
+      "description": "White nationalists carry Nazi and Confederate flags at the Unite the Right rally in Charlottesville, Virginia. Hours later one of them drove into counter-protesters, killing Heather Heyer.",
+      "photographer": "Anthony Crider",
+      "image": "images/154-charlottesville-unite-the-right.jpg",
+      "credits": {
+        "author": "Anthony Crider; cropped by Beyond My Ken (talk) 20:37, 9 April 2018 (UTC)",
+        "source": "Charlottesville \"Unite the Right\" Rally",
+        "license": "CC BY 2.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Charlottesville_%27Unite_the_Right%27_Rally_(35780274914)_crop.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Unite_the_Right_rally"
+    },
+    {
+      "id": 155,
+      "title": "Kim Jong Un and Moon Jae-in",
+      "category": "Politics",
+      "date": "2018-04-27",
+      "description": "The leaders of North and South Korea shake hands inside the Peace House at Panmunjom on the day Kim stepped over the border line and became the first North Korean leader to enter the South since the Korean War.",
+      "photographer": "Cheong Wa Dae (Blue House)",
+      "image": "images/155-kim-jong-un-and-moon-jae-in.jpg",
+      "credits": {
+        "author": "Cheongwadae / Blue House",
+        "source": "http://www.president.go.kr/img_KR/2018/04/2018042704.jpg",
+        "license": "KOGL Type 1",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:2018_inter-Korean_summit_01.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/April_2018_inter-Korean_summit"
+    },
+    {
+      "id": 156,
+      "title": "Merkel and Trump at the G7",
+      "category": "Politics",
+      "date": "2018-06-09",
+      "description": "Angela Merkel leans across the table towards Donald Trump, who sits with folded arms, during tense talks at the G7 summit in Canada. The German government released the photo and it quickly went viral.",
+      "photographer": "Jesco Denzel / German Federal Government",
+      "image": "images/156-merkel-and-trump-at-the-g7.jpg",
+      "credits": {
+        "author": "Jesco Denzel / German Federal Government",
+        "source": "Your copy, images/donald-trump-angela-merkel.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://time.com/5307314/donald-trump-angela-merkel-g-7-photograph",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/44th_G7_summit"
+    },
+    {
+      "id": 157,
+      "title": "Notre-Dame fire",
+      "category": "Culture",
+      "date": "2019-04-15",
+      "description": "Flames tear through the roof of Notre-Dame de Paris. The spire and medieval roof were lost, but the towers and main structure survived, and the cathedral reopened in December 2024.",
+      "photographer": "GodefroyParis",
+      "image": "images/157-notre-dame-fire.jpg",
+      "credits": {
+        "author": "GodefroyParis",
+        "source": "Own work",
+        "license": "CC BY-SA 4.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_en_feu,_20h06.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Notre-Dame_fire"
+    },
+    {
+      "id": 158,
+      "title": "Megan Rapinoe's victory pose",
+      "category": "Sports",
+      "date": "2019-06-28",
+      "description": "Megan Rapinoe spreads her arms after scoring against hosts France in the World Cup quarter-final in Paris, a pose that became a symbol of confidence and defiance.",
+      "photographer": "Not confirmed",
+      "image": "images/158-megan-rapinoe-s-victory-pose.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/megan-rapinoe.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.gettyimages.com/detail/news-photo/megan-rapinoe-of-the-usa-celebrates-after-scoring-her-teams-news-photo/1158881418",
+        "usage_note": "Copyrighted press photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+    },
+    {
+      "id": 159,
+      "title": "Eliud Kipchoge breaks two hours",
+      "category": "Sports",
+      "date": "2019-10-12",
+      "description": "Eliud Kipchoge sprints through the last 200 metres of the INEOS 1:59 Challenge in Vienna, where he became the first person to cover the marathon distance in under two hours: 1:59:40.",
+      "photographer": "Triathlet 79",
+      "image": "images/159-eliud-kipchoge-breaks-two-hours.jpg",
+      "credits": {
+        "author": "Triathlet 79",
+        "source": "Own work",
+        "license": "CC BY-SA 4.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:INEOS_159_Eliud_last_200m.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Ineos_1:59_Challenge"
+    },
+    {
+      "id": 160,
+      "title": "Perseverance lands on Mars",
+      "category": "Science & Technology",
+      "date": "2021-02-18",
+      "description": "NASA's Perseverance rover hangs from cables beneath its rocket-powered descent stage, moments before touching down in Jezero Crater.",
+      "photographer": "NASA / JPL-Caltech",
+      "image": "images/160-perseverance-lands-on-mars.jpg",
+      "credits": {
+        "author": "NASA/JPL-Caltech",
+        "source": "https://www.nasa.gov/sites/default/files/styles/full_width/public/thumbnails/image/rover_drop.jpg?itok=Szjpa6ka",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:NASA-MarsPerseveranceRover-LandingDrop-20210218.png"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Perseverance_(rover)"
+    },
+    {
+      "id": 161,
+      "title": "Death of Queen Elizabeth II",
+      "category": "Politics",
+      "date": "2022-09-18",
+      "description": "Soldiers stand vigil around the Queen's coffin in Westminster Hall. About 250,000 people queued to file past after her 70-year reign ended.",
+      "photographer": "Katie Chan",
+      "image": "images/161-death-of-queen-elizabeth-ii.jpg",
+      "credits": {
+        "author": "Katie Chan",
+        "source": "Own work",
+        "license": "CC BY-SA 4.0",
+        "free_to_reuse": true,
+        "source_page": "https://commons.wikimedia.org/wiki/File:Elizabeth_II_Lying-in-State_-_03.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Elizabeth_II"
+    },
+    {
+      "id": 163,
+      "title": "Hitler at the Bückeberg",
+      "category": "Politics",
+      "date": "1934-10",
+      "description": "Adolf Hitler walks through saluting crowds at the Reich Harvest Festival on the Bückeberg, one of the Nazi regime's largest propaganda rallies.",
+      "photographer": "Not confirmed",
+      "image": "images/163-hitler-at-the-buckeberg.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/hitler.avif",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://rarehistoricalphotos.com/reichserntedankfest-rally-thanksgiving-celebration-reich-1934/",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Reich_Harvest_Thanksgiving_Festival"
+    },
+    {
+      "id": 164,
+      "title": "Native American overlooking the transcontinental railroad",
+      "category": "Society",
+      "date": "c. 1868",
+      "description": "A Native American man looks down on the newly laid Central Pacific line from the top of the Palisades, 435 miles from Sacramento.",
+      "photographer": "Alfred A. Hart",
+      "image": "images/164-native-american-overlooking-the-railroad.jpg",
+      "credits": {
+        "author": "Alfred A. Hart",
+        "source": "Your copy in public/photos/native-american.jpg",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://rarehistoricalphotos.com/native-american-railroad-sacramento-1867/"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Alfred_A._Hart"
+    },
+    {
+      "id": 165,
+      "title": "Goebbels: Eyes of Hate",
+      "category": "Politics",
+      "date": "1933-09",
+      "description": "Joseph Goebbels glares at the camera in Geneva, a look often said to have followed his learning that photographer Alfred Eisenstaedt was Jewish.",
+      "photographer": "Alfred Eisenstaedt",
+      "image": "images/165-goebbels-eyes-of-hate.jpg",
+      "credits": {
+        "author": "Alfred Eisenstaedt",
+        "source": "Your copy in public/photos/goebbels.webp",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://time.com/3880669/goebbels-in-geneva-1933-beh",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Goebbels"
+    },
+    {
+      "id": 166,
+      "title": "Stalin in 1941",
+      "category": "War & Conflict",
+      "date": "1941-08",
+      "description": "An unguarded, exhausted-looking Stalin in the first summer of the German invasion.",
+      "photographer": "Editor of Komsomolskaya Pravda (name not given)",
+      "image": "images/166-stalin-in-1941.jpg",
+      "credits": {
+        "author": "Editor of Komsomolskaya Pravda (name not given)",
+        "source": "Your copy in public/photos/Stalin-rare-photo.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://rarehistoricalphotos.com/unauthorized-photo-of-stalin-1941/",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+    },
+    {
+      "id": 167,
+      "title": "Defeated soldier returns home",
+      "category": "War & Conflict",
+      "date": "1946",
+      "description": "A German prisoner of war returns to Frankfurt to find his home bombed and his family gone.",
+      "photographer": "Tony Vaccaro",
+      "image": "images/167-defeated-soldier-returns-home.jpg",
+      "credits": {
+        "author": "Tony Vaccaro",
+        "source": "Your copy in public/photos/german-soldier.jpeg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://rarehistoricalphotos.com/german-soldier-returns-home-1946/",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Tony_Vaccaro"
+    },
+    {
+      "id": 168,
+      "title": "Outside Looking In",
+      "category": "Society",
+      "date": "1956",
+      "description": "Black children look through a fence at a whites-only playground in Mobile, Alabama, from Gordon Parks's Segregation Story for LIFE.",
+      "photographer": "Gordon Parks",
+      "image": "images/168-outside-looking-in.jpg",
+      "credits": {
+        "author": "Gordon Parks",
+        "source": "Your copy in public/photos/segregation.png",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://artsandculture.google.com/asset/outside-looking-in-mobile-alabama-gordon-parks/iAEXbJxrvCy2BA",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Parks"
+    },
+    {
+      "id": 169,
+      "title": "South African Women's March",
+      "category": "Politics",
+      "date": "1956-08-09",
+      "description": "About 20,000 women march to the Union Buildings in Pretoria to protest against pass laws for Black women.",
+      "photographer": "Not confirmed",
+      "image": "images/169-south-african-womens-march.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/womens-march.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Women's_March_(South_Africa)",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing. The file's own label says 1955; confirm the date."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Women's_March_(South_Africa)"
+    },
+    {
+      "id": 170,
+      "title": "Women in Kabul",
+      "category": "Society",
+      "date": "1972",
+      "description": "Young women in miniskirts walk through Kabul. The scene was real, but unusual even then outside a small urban elite.",
+      "photographer": "Laurence Brun",
+      "image": "images/170-women-in-kabul.jpg",
+      "credits": {
+        "author": "Laurence Brun",
+        "source": "Your copy in public/photos/women-in-kabul.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.gettyimages.co.uk/detail/news-photo/women-in-afghanistan-1972-young-students-wearing-mini-news-photo/1290037170",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Women_in_Afghanistan"
+    },
+    {
+      "id": 171,
+      "title": "Zbigniew Religa after a 23-hour operation",
+      "category": "Science & Technology",
+      "date": "1987",
+      "description": "Surgeon Zbigniew Religa watches his patient's monitors after a long heart transplant while an assistant sleeps in the corner.",
+      "photographer": "James L. Stanfield / National Geographic",
+      "image": "images/171-zbigniew-religa-after-surgery.jpg",
+      "credits": {
+        "author": "James L. Stanfield / National Geographic",
+        "source": "Your copy, images/zbigniew-religa.webp; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.worldpressphoto.org/collection/photo-contest/1988/james-l-stanfield/1",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Zbigniew_Religa"
+    },
+    {
+      "id": 172,
+      "title": "Brandi Chastain's winning penalty",
+      "category": "Sports",
+      "date": "1999-07-10",
+      "description": "Brandi Chastain drops to her knees after scoring the penalty that won the United States the Women's World Cup.",
+      "photographer": "Not confirmed",
+      "image": "images/172-brandi-chastain-winning-penalty.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/brandi-chastain.webp",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.gettyimages.com/detail/news-photo/world-cup-usa-brandi-chastain-victorious-after-scoring-news-photo/81447170",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Brandi_Chastain"
+    },
+    {
+      "id": 173,
+      "title": "Iraqi man comforts his son",
+      "category": "War & Conflict",
+      "date": "2003-03-31",
+      "description": "A hooded Iraqi prisoner comforts his four-year-old son behind razor wire near Najaf. World Press Photo of the Year.",
+      "photographer": "Jean-Marc Bouju / AP",
+      "image": "images/173-iraqi-man-comforts-his-son.jpg",
+      "credits": {
+        "author": "Jean-Marc Bouju / AP",
+        "source": "Your copy in public/photos/iraqi-man.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.worldpressphoto.org/collection/photo-contest/2004/jean-marc-bouju/1",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Jean-Marc_Bouju"
+    },
+    {
+      "id": 174,
+      "title": "Facebook's founders",
+      "category": "Science & Technology",
+      "date": "2004",
+      "description": "Mark Zuckerberg and Dustin Moskovitz at Harvard, months after launching Facebook.",
+      "photographer": "Rick Friedman",
+      "image": "images/174-facebook-founders.jpg",
+      "credits": {
+        "author": "Rick Friedman",
+        "source": "Your copy in public/photos/facebook.webp",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://techland.time.com/?p=130655",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/History_of_Facebook"
+    },
+    {
+      "id": 175,
+      "title": "Rangers carry a murdered gorilla",
+      "category": "Nature",
+      "date": "2007-07",
+      "description": "Rangers and villagers carry the body of the silverback Senkwekwe, shot in Virunga National Park.",
+      "photographer": "Brent Stirton",
+      "image": "images/175-rangers-carry-a-murdered-gorilla.jpg",
+      "credits": {
+        "author": "Brent Stirton",
+        "source": "Your copy in public/photos/gorilla.avif",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.worldpressphoto.org/collection/photo-contest/2008/brent-stirton/1",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Virunga_National_Park"
+    },
+    {
+      "id": 176,
+      "title": "Siphiwe Tshabalala's World Cup goal",
+      "category": "Sports",
+      "date": "2010-06-11",
+      "description": "Siphiwe Tshabalala celebrates scoring the first goal of the first World Cup held in Africa, against Mexico in Johannesburg.",
+      "photographer": "Not confirmed",
+      "image": "images/176-tshabalala-world-cup-goal.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/tshabalala.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Siphiwe_Tshabalala",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Siphiwe_Tshabalala"
+    },
+    {
+      "id": 177,
+      "title": "Boy with suspected Ebola in Monrovia",
+      "category": "Society",
+      "date": "2014",
+      "description": "Health workers in protective suits carry a sick boy in Liberia during the West African Ebola epidemic.",
+      "photographer": "Not confirmed",
+      "image": "images/177-boy-with-suspected-ebola.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/ebola-boy.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.nbcnews.com/storyline/ebola-virus-outbreak/liberian-child-suspected-contracting-ebola-clings-life-n184406",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic"
+    },
+    {
+      "id": 178,
+      "title": "Serena Williams wins Wimbledon",
+      "category": "Sports",
+      "date": "2015-07-11",
+      "description": "Serena Williams wins Wimbledon to hold all four major titles at once for the second time, the 'Serena Slam'.",
+      "photographer": "Not confirmed",
+      "image": "images/178-serena-williams-wins-wimbledon.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/Serena-Williams.avif",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Serena_Williams",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams"
+    },
+    {
+      "id": 179,
+      "title": "Sepp Blatter showered with money",
+      "category": "Sports",
+      "date": "2015-07-20",
+      "description": "Comedian Simon Brodkin throws fake dollars over FIFA president Sepp Blatter at the height of the corruption scandal.",
+      "photographer": "Not confirmed",
+      "image": "images/179-sepp-blatter-showered-with-money.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/sepp-blatter.avif",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.rte.ie/sport/soccer/2015/0720/716053-money-rains-down-on-blatter-in-zurich",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Sepp_Blatter"
+    },
+    {
+      "id": 180,
+      "title": "Oscar Pistorius walks without his legs in court",
+      "category": "Society",
+      "date": "2016-06-15",
+      "description": "Oscar Pistorius walks on his stumps at his sentencing hearing for the murder of Reeva Steenkamp.",
+      "photographer": "Not confirmed",
+      "image": "images/180-oscar-pistorius-in-court.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/oscar-pistorius.avif",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.nbcnews.com/news/photo/pistorius-walks-across-court-without-prosthetics-show-vulnerability-n592941",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Trial_of_Oscar_Pistorius"
+    },
+    {
+      "id": 181,
+      "title": "Chad le Clos glances at Michael Phelps",
+      "category": "Sports",
+      "date": "2016-08-09",
+      "description": "Michael Phelps and Chad le Clos race side by side in the Olympic 200 metres butterfly final in Rio. Phelps won gold and Le Clos finished fourth.",
+      "photographer": "Pascal Le Segretain / Getty Images",
+      "image": "images/181-chad-le-clos-and-michael-phelps.jpg",
+      "credits": {
+        "author": "Pascal Le Segretain / Getty Images",
+        "source": "Your copy in public/photos/chad-le-clos.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://petapixel.com/2016/08/15/decisive-position-whats-best-photo-phelps-le-clos/",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Chad_le_Clos"
+    },
+    {
+      "id": 182,
+      "title": "La La Land and Moonlight mix-up",
+      "category": "Entertainment",
+      "date": "2017-02-26",
+      "description": "The card naming Moonlight as Best Picture is held up on stage after La La Land was announced by mistake at the Oscars.",
+      "photographer": "Not confirmed",
+      "image": "images/182-la-la-land-moonlight-mix-up.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy in public/photos/la-la-land-moonlight.avif",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/89th_Academy_Awards",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/89th_Academy_Awards"
+    },
+    {
+      "id": 183,
+      "title": "Sudan, the last male northern white rhino",
+      "category": "Nature",
+      "date": "2018-03",
+      "description": "Keeper Joseph Wachira says goodbye to Sudan, the last male northern white rhino, at Ol Pejeta Conservancy in Kenya.",
+      "photographer": "Ami Vitale",
+      "image": "images/183-sudan-the-last-male-northern-white-rhino.jpg",
+      "credits": {
+        "author": "Ami Vitale",
+        "source": "Your copy in public/photos/northen-white-rhino.avif",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.nhm.ac.uk/wpy/gallery/2020-the-last-goodbye",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Sudan_(rhinoceros)"
+    },
+    {
+      "id": 184,
+      "title": "Tiger Woods at the 2001 Masters",
+      "category": "Sports",
+      "date": "2001-04-08",
+      "description": "Tiger Woods tees off on the 18th hole at Augusta National in the final round of the 2001 Masters. He won by two shots and became the first golfer to hold all four modern professional majors at once, a feat known as the Tiger Slam.",
+      "photographer": "Fred Vuich / Sports Illustrated",
+      "image": "images/184-tiger-woods-2001-masters.jpg",
+      "credits": {
+        "author": "Fred Vuich / Sports Illustrated",
+        "source": "Your copy, images/184-tiger-woods-2001-masters.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.pga.com/story/meet-the-photographer-behind-tiger-woods-iconic-masters-photo",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/2001_Masters_Tournament"
+    },
+    {
+      "id": 185,
+      "title": "Covid kiss",
+      "category": "Society",
+      "date": "2020-06",
+      "description": "An elderly couple in masks embrace and kiss through a plastic sheet at a care home in Spain during the COVID-19 pandemic.",
+      "photographer": "Emilio Morenatti / AP (to confirm)",
+      "image": "images/185-covid-kiss.jpg",
+      "credits": {
+        "author": "Emilio Morenatti / AP (to confirm)",
+        "source": "Your copy in public/photos/covid-kiss.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+    },
+    {
+      "id": 186,
+      "title": "Greek wildfire",
+      "category": "Nature",
+      "date": "2021-08-08",
+      "description": "An elderly woman cries out as wildfire nears her home on the island of Evia.",
+      "photographer": "Konstantinos Tsakalidis / Bloomberg",
+      "image": "images/186-greek-wildfire.jpg",
+      "credits": {
+        "author": "Konstantinos Tsakalidis / Bloomberg",
+        "source": "Your copy in public/photos/greek-wildfires.webp",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://www.worldpressphoto.org/collection/photo-contest/2022/Konstantinos-Tsakalidis/1",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/2021_Greece_wildfires"
+    },
+    {
+      "id": 187,
+      "title": "Soup on Van Gogh's Sunflowers",
+      "category": "Culture",
+      "date": "2022-10-14",
+      "description": "Just Stop Oil activists Phoebe Plummer and Anna Holland after throwing tomato soup over Sunflowers at London's National Gallery. The painting was behind glass and unharmed.",
+      "photographer": "Just Stop Oil handout via AP",
+      "image": "images/187-soup-on-van-goghs-sunflowers.jpg",
+      "credits": {
+        "author": "Just Stop Oil handout via AP",
+        "source": "Your copy in public/photos/van-gogh.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/Just_Stop_Oil_Sunflowers_protest",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Just_Stop_Oil_Sunflowers_protest"
+    },
+    {
+      "id": 188,
+      "title": "ChatGPT launches",
+      "category": "Science & Technology",
+      "date": "2022-11-30",
+      "description": "Sam Altman's short post announcing ChatGPT.",
+      "photographer": "Screenshot of Sam Altman's post",
+      "image": "images/188-chatgpt-launches.jpg",
+      "credits": {
+        "author": "Screenshot of Sam Altman's post",
+        "source": "Your copy in public/photos/chatgpt.jpg",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/ChatGPT",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+      "id": 189,
+      "title": "Nsala of Wala",
+      "category": "Politics",
+      "date": "1904-05-14",
+      "description": "Nsala, a Congolese man, looks at the severed hand and foot of his five-year-old daughter, Boali. Guards of the Abir Congo Company had killed her after his village fell short of its rubber quota. The photo was used in the campaign against King Leopold II's brutal rule of the Congo Free State.",
+      "photographer": "Alice Seeley Harris",
+      "image": "images/189-nsala-of-wala.jpg",
+      "credits": {
+        "author": "Alice Seeley Harris",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://en.wikipedia.org/wiki/File:Nsala_of_Wala_with_His_Daughter’s_Hand_and_Foot.png"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Nsala_of_Wala_in_the_Nsongo_District"
+    },
+    {
+      "id": 190,
+      "title": "The man who refused to salute",
+      "category": "Politics",
+      "date": "1936-06-13",
+      "description": "Shipyard workers in Hamburg raise their arms in the Nazi salute at a ship launch while one man stands with his arms crossed. He is usually named as August Landmesser, who was punished for his relationship with a Jewish woman, but another family believes he is Gustav Wegert.",
+      "photographer": "Unknown",
+      "image": "images/190-man-refusing-the-nazi-salute.jpg",
+      "credits": {
+        "author": "Unknown",
+        "source": "Wikimedia Commons (cropped)",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://en.wikipedia.org/wiki/File:Shipyard_worker_refuses_to_give_the_Nazi_salute.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/August_Landmesser"
+    },
+    {
+      "id": 191,
+      "title": "Toffs and Toughs",
+      "category": "Society",
+      "date": "1937-07-09",
+      "description": "Two Harrow schoolboys in top hats, Peter Wagner and Tim Dyson, wait outside Lord's Cricket Ground as three local boys, George Salmon, Jack Catlin and George Young, look on. The picture became a lasting symbol of Britain's class divide.",
+      "photographer": "Jimmy Sime / Central Press",
+      "image": "images/191-toffs-and-toughs.jpg",
+      "credits": {
+        "author": "Jimmy Sime / Central Press",
+        "source": "Your copy in images/191-toffs-and-toughs.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/File:Toffs_and_Toughs.jpg",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Toffs_and_Toughs"
+    },
+    {
+      "id": 192,
+      "title": "The Last Jew in Vinnitsa",
+      "category": "War & Conflict",
+      "date": "1941-07-28",
+      "description": "A member of Einsatzgruppe C, a Nazi death squad, is about to shoot a Jewish man kneeling at the edge of a mass grave in Ukraine. The title comes from words written on the back of a print, but research suggests the photo was probably taken in Berdychiv.",
+      "photographer": "Unknown",
+      "image": "images/192-the-last-jew-in-vinnitsa.jpg",
+      "credits": {
+        "author": "Unknown",
+        "source": "Wikimedia Commons",
+        "license": "Public domain",
+        "free_to_reuse": true,
+        "source_page": "https://en.wikipedia.org/wiki/File:The_last_Jew_in_Vinnitsa,_1941.jpg"
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Jew_in_Vinnitsa"
+    },
+    {
+      "id": 193,
+      "title": "Dresden after the bombing",
+      "category": "War & Conflict",
+      "date": "1945",
+      "description": "A statue on Dresden's town hall tower looks over the ruined city. Allied air raids in February 1945 destroyed the centre and killed around 25,000 people.",
+      "photographer": "Richard Peter",
+      "image": "images/193-dresden-after-the-bombing.jpg",
+      "credits": {
+        "author": "Richard Peter",
+        "source": "Deutsche Fotothek, via Wikimedia Commons",
+        "license": "CC BY-SA 3.0 DE",
+        "free_to_reuse": true,
+        "source_page": "https://en.wikipedia.org/wiki/File:Fotothek_df_ps_0000010_Blick_vom_Rathausturm.jpg",
+        "usage_note": "Credit Richard Peter / Deutsche Fotothek, link the licence and share changes under the same licence."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Bombing_of_Dresden"
+    },
+    {
+      "id": 194,
+      "title": "Evelyn McHale",
+      "category": "Society",
+      "date": "1947-05-01",
+      "description": "Evelyn McHale, a 23-year-old bookkeeper, lies on a crushed car after her death at the Empire State Building. Photography student Robert Wiles took the picture minutes later. It was published around the world and later inspired Andy Warhol.",
+      "photographer": "Robert Wiles",
+      "image": "images/194-evelyn-mchale.jpg",
+      "credits": {
+        "author": "Robert Wiles",
+        "source": "Your copy in images/194-evelyn-mchale.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/File:Evelyn_McHale.jpg",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_McHale"
+    },
+    {
+      "id": 195,
+      "title": "David Kirby on his deathbed",
+      "category": "Society",
+      "date": "1990",
+      "description": "AIDS activist David Kirby is held by his father, with his family beside him, in an Ohio hospice near the end of his life. Life magazine published the photo in November 1990, and it helped change how the public saw people with AIDS.",
+      "photographer": "Therese Frare",
+      "image": "images/195-david-kirby-on-his-deathbed.jpg",
+      "credits": {
+        "author": "Therese Frare",
+        "source": "Your copy in images/195-david-kirby-on-his-deathbed.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/File:David_Kirby's_Deathbed.jpg",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/David_Kirby_(activist)"
+    },
+    {
+      "id": 196,
+      "title": "Car for sale after the Wall Street Crash",
+      "category": "Society",
+      "date": "1929",
+      "description": "Investor Walter Thornton offers his car for $100 in cash on a New York street after losing his money in the Wall Street Crash.",
+      "photographer": "Bettmann / Getty Images",
+      "image": "images/196-car-for-sale-after-the-crash.jpg",
+      "credits": {
+        "author": "Bettmann / Getty Images",
+        "source": "Your copy in public/photos/1929-wall-street-crash.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://medium.com/@mashster/the-50-most-powerful-thought-provoking-and-iconic-photographs-ever-taken-284d7bf42150",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing. This copy has been colourised; the original is black and white."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929"
+    },
+    {
+      "id": 197,
+      "title": "The last known photo of Hitler",
+      "category": "War & Conflict",
+      "date": "1945-04",
+      "description": "Adolf Hitler and his adjutant Julius Schaub look over the ruins of the Reich Chancellery in Berlin. It is often called the last photo of him, taken about two days before his suicide on 30 April 1945.",
+      "photographer": "Unknown",
+      "image": "images/197-last-known-photo-of-hitler.jpg",
+      "credits": {
+        "author": "Unknown",
+        "source": "Your copy in public/photos/last-picture-adolf-hitler-1945.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://medium.com/@mashster/the-50-most-powerful-thought-provoking-and-iconic-photographs-ever-taken-284d7bf42150",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Death_of_Adolf_Hitler"
+    },
+    {
+      "id": 199,
+      "title": "Survivor of the Rwandan genocide",
+      "category": "War & Conflict",
+      "date": "1994",
+      "description": "A Hutu man bears deep machete scars across his face. He was attacked by Hutu militia who suspected him of sympathising with the Tutsi during the Rwandan genocide.",
+      "photographer": "James Nachtwey",
+      "image": "images/199-survivor-of-the-rwandan-genocide.jpg",
+      "credits": {
+        "author": "James Nachtwey",
+        "source": "Your copy in public/photos/rwandan-genocide.jpg; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://medium.com/@mashster/the-50-most-powerful-thought-provoking-and-iconic-photographs-ever-taken-284d7bf42150",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Rwandan_genocide"
+    },
+    {
+      "id": 200,
+      "title": "Penicillin production",
+      "category": "Science & Technology",
+      "date": "c. 1943",
+      "description": "Two women fill glass flasks used to grow the mould that makes penicillin. Alexander Fleming discovered the drug in 1928, but it was mass-produced only during the Second World War. It was the first widely used antibiotic and has saved millions of lives.",
+      "photographer": "Not confirmed",
+      "image": "images/200-penicillin-production.jpg",
+      "credits": {
+        "author": "Not confirmed",
+        "source": "Your copy, images/penicilin.avif; original source not recorded",
+        "license": "All rights reserved",
+        "free_to_reuse": false,
+        "source_page": "https://en.wikipedia.org/wiki/History_of_penicillin",
+        "usage_note": "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing. The date is an estimate."
+      },
+      "wikipedia": "https://en.wikipedia.org/wiki/Penicillin"
     }
   ],
   "notes": "Images and credit/licence data from Wikimedia Commons and English Wikipedia, collected December 2026. Check each image's source_page before publishing."

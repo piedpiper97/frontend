@@ -2,15 +2,9 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { assets } from "@/assets/assets";
-
-const navLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#society", label: "Society" },
-  { href: "#politics", label: "Politics" },
-  { href: "#culture", label: "Sports & Pop Culture" },
-  { href: "#Science", label: "Science & Nature" },
-];
+import { navLinks } from "@/data/navigation";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -18,25 +12,31 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className="w-full z-50 flex items-center justify-between bg-black">
-        <a href="#home">
+      <nav className="w-full sticky top-0 px-5 lg:px-8 py-4 z-50 flex items-center justify-between bg-black">
+        <Link href="/">
           <Image
             src={assets.logo}
             alt=""
             className="w-24 cursor-pointer mr-14"
           />
-        </a>
+        </Link>
 
         <ul className="hidden md:flex items-center justify-between gap-7">
           {navLinks.map((link) => (
-            <li key={link.href} className="font-title">
-              <a href={link.href}>{link.label}</a>
+            <li key={link.href} className="font-title hover:text-gray-500">
+              <Link href={link.href}>{link.label}</Link>
             </li>
           ))}
         </ul>
 
         <div className="hidden md:flex items-center gap-3">
-          <a href="#suggestion" className="font-title flex items-center gap-2">
+          {/* A plain <a>, not <Link>: on the home page the browser then scrolls smoothly to the form
+              (Next turns smooth scrolling off for its own navigations); from other pages it loads home there. */}
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+          <a
+            href="/#suggestion"
+            className="font-title flex items-center gap-2 hover:text-gray-500"
+          >
             Make suggestion
             <Image src={assets.add} alt="plus sign" className="w-4"></Image>
           </a>
@@ -55,14 +55,18 @@ const Navbar = () => {
             src={assets.menu_white}
             alt=""
             className={`absolute inset-0 w-full h-full px-3 object-contain transition-all duration-300 ease-in-out ${
-              menuOpen ? "opacity-0 rotate-90 scale-75" : "opacity-100 rotate-0 scale-100"
+              menuOpen
+                ? "opacity-0 rotate-90 scale-75"
+                : "opacity-100 rotate-0 scale-100"
             }`}
           />
           <Image
             src={assets.close_white}
             alt=""
             className={`absolute inset-0 w-full h-full px-3 object-contain transition-all duration-300 ease-in-out ${
-              menuOpen ? "opacity-100 rotate-0 scale-100" : "opacity-0 -rotate-90 scale-75"
+              menuOpen
+                ? "opacity-100 rotate-0 scale-100"
+                : "opacity-0 -rotate-90 scale-75"
             }`}
           />
         </button>
@@ -79,14 +83,16 @@ const Navbar = () => {
           <ul className="flex flex-col gap-5 px-6 py-5">
             {navLinks.map((link) => (
               <li key={link.href} className="font-title">
-                <a href={link.href} onClick={closeMenu}>
+                <Link href={link.href} onClick={closeMenu}>
                   {link.label}
-                </a>
+                </Link>
               </li>
             ))}
             <li>
+              {/* Plain <a> on purpose: see the desktop link above. */}
+              {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
               <a
-                href="#suggestion"
+                href="/#suggestion"
                 onClick={closeMenu}
                 className="font-title flex items-center gap-2"
               >

@@ -2,36 +2,22 @@ import type { GalleryPhoto } from "./types";
 
 import photo001 from "@/images/001-view-from-the-window-at-le-gras.jpg";
 import photo009 from "@/images/009-the-horse-in-motion.jpg";
-import photo012 from "@/images/012-bison-skull-pile.jpg";
-import photo013 from "@/images/013-hand-mit-ringen.gif";
 import photo014 from "@/images/014-snowflake-photographs-of-wilson-bentley.jpg";
 import photo015 from "@/images/015-wright-brothers-first-flight.jpg";
-import photo017 from "@/images/017-san-francisco-earthquake.jpg";
 import photo020 from "@/images/020-roald-amundsen-at-the-south-pole.jpg";
-import photo024 from "@/images/024-shackleton-s-endurance.jpg";
 import photo029 from "@/images/029-albert-einstein.jpg";
 import photo030 from "@/images/030-marie-curie.jpg";
 import photo031 from "@/images/031-solvay-conference.jpg";
 import photo036 from "@/images/036-thylacines-at-the-national-zoo.png";
-import photo037 from "@/images/037-dust-storm-in-cimarron-county.jpg";
 import photo041 from "@/images/041-hindenburg-disaster.jpg";
-import photo045 from "@/images/045-moonrise-hernandez-new-mexico.jpg";
 import photo046 from "@/images/046-the-tetons-and-the-snake-river.jpg";
 import photo054 from "@/images/054-trinity-test.jpg";
-import photo058 from "@/images/058-first-photo-of-earth-from-space.jpg";
-import photo061 from "@/images/061-photo-51.jpg";
-import photo062 from "@/images/062-edmund-hillary-and-tenzing-norgay.jpg";
-import photo068 from "@/images/068-yuri-gagarin.jpg";
 import photo077 from "@/images/077-earthrise.jpg";
 import photo078 from "@/images/078-buzz-aldrin-on-the-moon.jpg";
 import photo079 from "@/images/079-apollo-11-bootprint.jpg";
 import photo085 from "@/images/085-the-blue-marble.jpg";
-import photo090 from "@/images/090-mount-st-helens-eruption.jpg";
-import photo092 from "@/images/092-omayra-sanchez.jpg";
 import photo094 from "@/images/094-space-shuttle-challenger-disaster.jpg";
 import photo095 from "@/images/095-chernobyl-disaster.jpg";
-import photo100 from "@/images/100-pale-blue-dot.png";
-import photo101 from "@/images/101-les-horribles-cernettes.jpg";
 import photo103 from "@/images/103-pillars-of-creation.jpg";
 import photo106 from "@/images/106-hubble-ultra-deep-field.jpg";
 import photo107 from "@/images/107-hurricane-katrina.jpg";
@@ -41,6 +27,21 @@ import photo113 from "@/images/113-lonesome-george.jpg";
 import photo116 from "@/images/116-first-image-of-a-black-hole.jpg";
 import photo117 from "@/images/117-sars-cov-2-under-the-microscope.jpg";
 import photo119 from "@/images/119-webb-s-first-deep-field.jpg";
+import photo120 from "@/images/120-tesla-in-his-colorado-springs-lab.jpg";
+import photo121 from "@/images/121-last-wild-barbary-lion.jpg";
+import photo128 from "@/images/128-bruce-mccandless-untethered-in-space.jpg";
+import photo136 from "@/images/136-large-hadron-collider.jpg";
+import photo138 from "@/images/138-haiti-earthquake.jpg";
+import photo140 from "@/images/140-eyjafjallajokull-eruption.jpg";
+import photo144 from "@/images/144-fukushima-disaster.jpg";
+import photo160 from "@/images/160-perseverance-lands-on-mars.jpg";
+import photo171 from "@/images/171-zbigniew-religa-after-surgery.jpg";
+import photo174 from "@/images/174-facebook-founders.jpg";
+import photo175 from "@/images/175-rangers-carry-a-murdered-gorilla.jpg";
+import photo183 from "@/images/183-sudan-the-last-male-northern-white-rhino.jpg";
+import photo186 from "@/images/186-greek-wildfire.jpg";
+import photo188 from "@/images/188-chatgpt-launches.jpg";
+import photo200 from "@/images/200-penicillin-production.jpg";
 
 export const scienceNature: GalleryPhoto[] = [
   {
@@ -78,40 +79,6 @@ export const scienceNature: GalleryPhoto[] = [
     wikipedia: "https://en.wikipedia.org/wiki/The_Horse_in_Motion",
   },
   {
-    id: "012-bison-skull-pile",
-    src: photo012,
-    title: "Bison skull pile",
-    category: "Science & Nature",
-    date: "c. 1892",
-    description: "A mountain of bison skulls waiting to be ground into fertilizer, a stark record of the near-extinction of the American bison.",
-    photographer: "Unknown photographer",
-    credits: {
-      author: "Unknown authorPhoto edited by User:PawełMM",
-      source: "Burton Historical Collection, Detroit Public Library",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Bison_hunting",
-  },
-  {
-    id: "013-hand-mit-ringen",
-    src: photo013,
-    title: "Hand mit Ringen",
-    category: "Science & Nature",
-    date: "1895-12-22",
-    description: "The first medical X-ray: Wilhelm Röntgen's image of his wife Anna Bertha's hand, wedding ring included.",
-    photographer: "Wilhelm Röntgen",
-    credits: {
-      author: "Wilhelm Röntgen.",
-      source: "[1]",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.gif",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Hand_mit_Ringen",
-  },
-  {
     id: "014-snowflake-photographs-of-wilson-bentley",
     src: photo014,
     title: "Snowflake photographs of Wilson Bentley",
@@ -146,23 +113,6 @@ export const scienceNature: GalleryPhoto[] = [
     wikipedia: "https://en.wikipedia.org/wiki/Wright_Flyer",
   },
   {
-    id: "017-san-francisco-earthquake",
-    src: photo017,
-    title: "San Francisco earthquake",
-    category: "Science & Nature",
-    date: "1906-04-18",
-    description: "Ruins of San Francisco after the 1906 earthquake and fires destroyed about 80% of the city.",
-    photographer: "Arnold Genthe / unknown",
-    credits: {
-      author: "Chadwick, H. D",
-      source: "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Post-and-Grant-Avenue-Look.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake",
-  },
-  {
     id: "020-roald-amundsen-at-the-south-pole",
     src: photo020,
     title: "Roald Amundsen at the South Pole",
@@ -180,36 +130,20 @@ export const scienceNature: GalleryPhoto[] = [
     wikipedia: "https://en.wikipedia.org/wiki/Amundsen's_South_Pole_expedition",
   },
   {
-    id: "024-shackleton-s-endurance",
-    src: photo024,
-    title: "Shackleton's Endurance",
-    category: "Science & Nature",
-    date: "1915",
-    description: "Frank Hurley photographed Shackleton's ship Endurance in Antarctica before pack ice trapped and crushed her in 1915. All 28 men survived one of history's greatest rescues.",
-    photographer: "Frank Hurley",
-    credits: {
-      author: "Frank Hurley",
-      source: "State Library of New South Wales ON 26 -12",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
-  },
-  {
     id: "029-albert-einstein",
     src: photo029,
     title: "Albert Einstein",
     category: "Science & Nature",
-    date: "1921",
-    description: "Portrait of Albert Einstein, the year he won the Nobel Prize in Physics.",
-    photographer: "Ferdinand Schmutzer",
+    date: "1951-03-14",
+    description: "Tired of smiling for photographers on his 72nd birthday, Albert Einstein sticks out his tongue from the back seat of a car in Princeton. He liked the picture so much that he sent copies to his friends.",
+    photographer: "Arthur Sasse",
     credits: {
-      author: "Oren Jack Turner",
-      source: "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID cph.3b46036.This tag does not indicate the copyright status of the attached wo",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+      author: "Arthur Sasse",
+      source: "Your copy, images/einstein.avif; original source not recorded",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://en.wikipedia.org/wiki/Arthur_Sasse",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Albert_Einstein",
   },
@@ -265,23 +199,6 @@ export const scienceNature: GalleryPhoto[] = [
     wikipedia: "https://en.wikipedia.org/wiki/Benjamin_(thylacine)",
   },
   {
-    id: "037-dust-storm-in-cimarron-county",
-    src: photo037,
-    title: "Dust storm in Cimarron County",
-    category: "Science & Nature",
-    date: "1936-04",
-    description: "A farmer and his sons walk through a dust storm in Oklahoma. Arthur Rothstein's photo became the defining image of the Dust Bowl, an ecological disaster made worse by poor farming practices.",
-    photographer: "Arthur Rothstein",
-    credits: {
-      author: "Arthur Rothstein",
-      source: "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsc.00241.This tag does not indicate the copyright status of the attached wo",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Dust_Bowl",
-  },
-  {
     id: "041-hindenburg-disaster",
     src: photo041,
     title: "Hindenburg disaster",
@@ -297,23 +214,6 @@ export const scienceNature: GalleryPhoto[] = [
       sourcePage: "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Hindenburg_disaster",
-  },
-  {
-    id: "045-moonrise-hernandez-new-mexico",
-    src: photo045,
-    title: "Moonrise, Hernandez, New Mexico",
-    category: "Science & Nature",
-    date: "1941-11-01",
-    description: "Ansel Adams's moon rising over a village and cemetery, one of the most celebrated landscape photographs.",
-    photographer: "Ansel Adams",
-    credits: {
-      author: "Ansel Adams",
-      source: "Christies",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Moonrise,_Hernandez,_New_Mexico_(cropped).jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Moonrise,_Hernandez,_New_Mexico",
   },
   {
     id: "046-the-tetons-and-the-snake-river",
@@ -348,74 +248,6 @@ export const scienceNature: GalleryPhoto[] = [
       sourcePage: "https://commons.wikimedia.org/wiki/File:Trinity_shot_color.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)",
-  },
-  {
-    id: "058-first-photo-of-earth-from-space",
-    src: photo058,
-    title: "First photo of Earth from space",
-    category: "Science & Nature",
-    date: "1946-10-24",
-    description: "A camera on a captured V-2 rocket launched from New Mexico took the first photographs of Earth from space.",
-    photographer: "US Army / Applied Physics Laboratory",
-    credits: {
-      author: "U.S. Army",
-      source: "White Sands Missile Range/Applied Physics Laboratory [1] https://chaoglobal.wordpress.com/2015/03/01/nasa-15/",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/V-2_No._13",
-  },
-  {
-    id: "061-photo-51",
-    src: photo061,
-    title: "Photo 51",
-    category: "Science & Nature",
-    date: "1952-05",
-    description: "Rosalind Franklin and Raymond Gosling's X-ray diffraction image that revealed the double-helix structure of DNA.",
-    photographer: "Raymond Gosling / Rosalind Franklin",
-    credits: {
-      author: "Raymond Gosling",
-      source: "King's College London Archives: KDBP1/1/867. Taken from \"The double helix: “Photo 51” revisited\" by Thoru Pederson (https://doi.org/10.1096/fj.202000119)",
-      license: "PD",
-      freeToReuse: true,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Photo_51_x-ray_diffraction_image.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Photo_51",
-  },
-  {
-    id: "062-edmund-hillary-and-tenzing-norgay",
-    src: photo062,
-    title: "Edmund Hillary and Tenzing Norgay",
-    category: "Science & Nature",
-    date: "1953-05-29",
-    description: "Hillary and Tenzing after making the first confirmed ascent of Mount Everest on 29 May 1953.",
-    photographer: "Unknown photographer",
-    credits: {
-      author: "Jamling Tenzing Norgay",
-      source: "http://www.tenzing-norgay-trekking.de",
-      license: "CC BY-SA 3.0",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition",
-  },
-  {
-    id: "068-yuri-gagarin",
-    src: photo068,
-    title: "Yuri Gagarin",
-    category: "Science & Nature",
-    date: "1961",
-    description: "Yuri Gagarin, the first human in space, orbited Earth on 12 April 1961.",
-    photographer: "Unknown photographer",
-    credits: {
-      author: "Александр Моклецов / СовИнформБюро",
-      source: "Мигулин С. И. К 80-летию со дня рождения первого космонавта Земли Ю.А. Гагарина. Министерство обороны Российской Федерации., РИА Новости Медиабанк",
-      license: "CC BY 4.0",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Yuri_Gagarin",
   },
   {
     id: "077-earthrise",
@@ -486,41 +318,6 @@ export const scienceNature: GalleryPhoto[] = [
     wikipedia: "https://en.wikipedia.org/wiki/The_Blue_Marble",
   },
   {
-    id: "090-mount-st-helens-eruption",
-    src: photo090,
-    title: "Mount St. Helens eruption",
-    category: "Science & Nature",
-    date: "1980-05-18",
-    description: "The deadliest volcanic eruption in US history blew away the mountain's north face.",
-    photographer: "Austin Post / USGS",
-    credits: {
-      author: "Austin Post",
-      source: "Huge tif converted to jpeg and caption from USGS Mount St. Helens, Washington May 18, 1980 Eruption Images",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
-  },
-  {
-    id: "092-omayra-sanchez",
-    src: photo092,
-    title: "Omayra Sánchez",
-    category: "Science & Nature",
-    date: "1985-11",
-    description: "A 13-year-old trapped in debris after the Nevado del Ruiz eruption in Colombia; the image exposed failures in disaster response.",
-    photographer: "Frank Fournier",
-    credits: {
-      author: "Frank Fournier",
-      source: "Frank Fournier, Contact Press Images; taken from [1]",
-      license: "Fair use",
-      freeToReuse: false,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Omayra_Sanchez.jpg",
-      usageNote: "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Omayra_Sánchez",
-  },
-  {
     id: "094-space-shuttle-challenger-disaster",
     src: photo094,
     title: "Space Shuttle Challenger disaster",
@@ -553,41 +350,6 @@ export const scienceNature: GalleryPhoto[] = [
       sourcePage: "https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Chernobyl_disaster",
-  },
-  {
-    id: "100-pale-blue-dot",
-    src: photo100,
-    title: "Pale Blue Dot",
-    category: "Science & Nature",
-    date: "1990-02-14",
-    description: "Voyager 1 photographed Earth from 6 billion km away as a speck in a sunbeam, which inspired Carl Sagan's famous reflection.",
-    photographer: "NASA / JPL",
-    credits: {
-      author: "Voyager 1",
-      source: "http://visibleearth.nasa.gov/view.php?id=52392https://photojournal.jpl.nasa.gov/catalog/PIA00452",
-      license: "Public domain",
-      freeToReuse: true,
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Pale_Blue_Dot",
-  },
-  {
-    id: "101-les-horribles-cernettes",
-    src: photo101,
-    title: "Les Horribles Cernettes",
-    category: "Science & Nature",
-    date: "1992",
-    description: "A CERN parody band's photo is widely cited as the first photograph uploaded to the World Wide Web.",
-    photographer: "Silvano de Gennaro",
-    credits: {
-      author: "Silvano de Gennaro",
-      source: "http://musiclub.web.cern.ch/MusiClub/bands/cernettes/firstband.html (Wayback Machine archive) (WebCite mirror)",
-      license: "Fair use",
-      freeToReuse: false,
-      sourcePage: "https://en.wikipedia.org/wiki/File:Les_Horribles_Cernettes_in_1992.jpg",
-      usageNote: "Copyrighted. Hosted on Wikipedia under fair use only; get permission from the rights holder (or link to it) before publishing.",
-    },
-    wikipedia: "https://en.wikipedia.org/wiki/Les_Horribles_Cernettes",
   },
   {
     id: "103-pillars-of-creation",
@@ -741,5 +503,267 @@ export const scienceNature: GalleryPhoto[] = [
       sourcePage: "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
     },
     wikipedia: "https://en.wikipedia.org/wiki/Webb's_First_Deep_Field",
+  },
+  {
+    id: "120-tesla-in-his-colorado-springs-lab",
+    src: photo120,
+    title: "Tesla in his Colorado Springs lab",
+    category: "Science & Nature",
+    date: "1899-12",
+    description: "Nikola Tesla appears to read calmly beneath giant arcs of electricity. It is a double exposure: the sparks and the seated inventor were photographed separately as publicity for his experiments.",
+    photographer: "Dickenson V. Alley",
+    credits: {
+      author: "Dickenson V. Alley",
+      source: "https://wellcomeimages.org/indexplus/obf_images/4c/6e/da5709a57832dbbb048ba4a17fe6.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0014782.html Wellcome Collection gallery (2018-03-31): https",
+      license: "Public domain",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782_-_restoration2.jpg",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Nikola_Tesla",
+  },
+  {
+    id: "121-last-wild-barbary-lion",
+    src: photo121,
+    title: "Last photographed wild Barbary lion",
+    category: "Science & Nature",
+    date: "1925",
+    description: "A lone Barbary lion in Morocco's Atlas Mountains, seen from a plane on the Casablanca-Dakar route. It is the last known photograph of the subspecies in the wild.",
+    photographer: "Marcelin Flandrin",
+    credits: {
+      author: "Marcelin Flandrin",
+      source: "Black, Simon A. (April 3, 2013) Examining the Extinction of the Barbary Lion and Its Implications for Felid Conservation doi:10.1371/journal.pone.0060174",
+      license: "Public domain",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Wild_Barbary_lion_in_1925.tif",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Barbary_lion",
+  },
+  {
+    id: "128-bruce-mccandless-untethered-in-space",
+    src: photo128,
+    title: "Bruce McCandless untethered in space",
+    category: "Science & Nature",
+    date: "1984-02",
+    description: "NASA astronaut Bruce McCandless II floats free above Earth on mission STS-41-B, using a jet-powered backpack to make the first untethered spacewalk.",
+    photographer: "NASA",
+    credits: {
+      author: "NASA",
+      source: "grin.hq.nasa.gov at the Wayback Machine (archived 2001-02-23)",
+      license: "Public domain",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Bruce_McCandless_II",
+  },
+  {
+    id: "136-large-hadron-collider",
+    src: photo136,
+    title: "Large Hadron Collider",
+    category: "Science & Nature",
+    date: "2005-11-04",
+    description: "Eight giant magnets ring the ATLAS detector during its construction at CERN, dwarfing the worker below. The Large Hadron Collider first ran in 2008, and in 2012 ATLAS helped discover the Higgs boson.",
+    photographer: "Maximilien Brice / CERN",
+    credits: {
+      author: "Maximilien Brice, CERN",
+      source: "https://cds.cern.ch/record/910381, Archive",
+      license: "CC BY 4.0",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Installing_the_ATLAS_Calorimeter_-_edit1.jpg",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
+  },
+  {
+    id: "138-haiti-earthquake",
+    src: photo138,
+    title: "Haiti earthquake",
+    category: "Science & Nature",
+    date: "2010-01-13",
+    description: "Haiti's National Palace lies crushed the day after a magnitude 7.0 earthquake devastated Port-au-Prince and killed well over 100,000 people.",
+    photographer: "Logan Abassi / UNDP",
+    credits: {
+      author: "Logan Abassi / UNDP Global",
+      source: "United Nations Development Programme, originally posted to Flickr as Haiti Earthquake",
+      license: "CC BY 2.0",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Haitian_national_palace_earthquake.jpg",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+  },
+  {
+    id: "140-eyjafjallajokull-eruption",
+    src: photo140,
+    title: "Eyjafjallajökull eruption",
+    category: "Science & Nature",
+    date: "2010-04",
+    description: "Iceland's Eyjafjallajökull volcano erupts. Its ash cloud closed much of Europe's airspace for days.",
+    photographer: "Terje Sørgjerd",
+    credits: {
+      author: "Terje Sørgjerd",
+      source: "Terje Sørgjerd",
+      license: "CC BY-SA 3.0",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Eyjafjallaj%C3%B6kull_by_Terje_S%C3%B8rgjerd.jpg",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallajökull",
+  },
+  {
+    id: "144-fukushima-disaster",
+    src: photo144,
+    title: "Fukushima disaster",
+    category: "Science & Nature",
+    date: "2011-03-15",
+    description: "The wrecked Unit 3 building at Fukushima Daiichi after a hydrogen explosion. The 11 March earthquake and tsunami had knocked out the plant's cooling, causing three meltdowns.",
+    photographer: "Agency for Natural Resources and Energy, Japan",
+    credits: {
+      author: "資源エネルギー庁",
+      source: "https://www.enecho.meti.go.jp/about/special/johoteikyo/fukushima2021_02.html",
+      license: "CC BY 4.0",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Appearance_of_Fukushima_I_Nuclear_Power_Plant_Unit_3_after_the_explosion_20110315.jpg",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+  },
+  {
+    id: "160-perseverance-lands-on-mars",
+    src: photo160,
+    title: "Perseverance lands on Mars",
+    category: "Science & Nature",
+    date: "2021-02-18",
+    description: "NASA's Perseverance rover hangs from cables beneath its rocket-powered descent stage, moments before touching down in Jezero Crater.",
+    photographer: "NASA / JPL-Caltech",
+    credits: {
+      author: "NASA/JPL-Caltech",
+      source: "https://www.nasa.gov/sites/default/files/styles/full_width/public/thumbnails/image/rover_drop.jpg?itok=Szjpa6ka",
+      license: "Public domain",
+      freeToReuse: true,
+      sourcePage: "https://commons.wikimedia.org/wiki/File:NASA-MarsPerseveranceRover-LandingDrop-20210218.png",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Perseverance_(rover)",
+  },
+  {
+    id: "171-zbigniew-religa-after-surgery",
+    src: photo171,
+    title: "Zbigniew Religa after a 23-hour operation",
+    category: "Science & Nature",
+    date: "1987",
+    description: "Surgeon Zbigniew Religa watches his patient's monitors after a long heart transplant while an assistant sleeps in the corner.",
+    photographer: "James L. Stanfield / National Geographic",
+    credits: {
+      author: "James L. Stanfield / National Geographic",
+      source: "Your copy, images/zbigniew-religa.webp; original source not recorded",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://www.worldpressphoto.org/collection/photo-contest/1988/james-l-stanfield/1",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Zbigniew_Religa",
+  },
+  {
+    id: "174-facebook-founders",
+    src: photo174,
+    title: "Facebook's founders",
+    category: "Science & Nature",
+    date: "2004",
+    description: "Mark Zuckerberg and Dustin Moskovitz at Harvard, months after launching Facebook.",
+    photographer: "Rick Friedman",
+    credits: {
+      author: "Rick Friedman",
+      source: "Your copy in public/photos/facebook.webp",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://techland.time.com/?p=130655",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/History_of_Facebook",
+  },
+  {
+    id: "175-rangers-carry-a-murdered-gorilla",
+    src: photo175,
+    title: "Rangers carry a murdered gorilla",
+    category: "Science & Nature",
+    date: "2007-07",
+    description: "Rangers and villagers carry the body of the silverback Senkwekwe, shot in Virunga National Park.",
+    photographer: "Brent Stirton",
+    credits: {
+      author: "Brent Stirton",
+      source: "Your copy in public/photos/gorilla.avif",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://www.worldpressphoto.org/collection/photo-contest/2008/brent-stirton/1",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Virunga_National_Park",
+  },
+  {
+    id: "183-sudan-the-last-male-northern-white-rhino",
+    src: photo183,
+    title: "Sudan, the last male northern white rhino",
+    category: "Science & Nature",
+    date: "2018-03",
+    description: "Keeper Joseph Wachira says goodbye to Sudan, the last male northern white rhino, at Ol Pejeta Conservancy in Kenya.",
+    photographer: "Ami Vitale",
+    credits: {
+      author: "Ami Vitale",
+      source: "Your copy in public/photos/northen-white-rhino.avif",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://www.nhm.ac.uk/wpy/gallery/2020-the-last-goodbye",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Sudan_(rhinoceros)",
+  },
+  {
+    id: "186-greek-wildfire",
+    src: photo186,
+    title: "Greek wildfire",
+    category: "Science & Nature",
+    date: "2021-08-08",
+    description: "An elderly woman cries out as wildfire nears her home on the island of Evia.",
+    photographer: "Konstantinos Tsakalidis / Bloomberg",
+    credits: {
+      author: "Konstantinos Tsakalidis / Bloomberg",
+      source: "Your copy in public/photos/greek-wildfires.webp",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://www.worldpressphoto.org/collection/photo-contest/2022/Konstantinos-Tsakalidis/1",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/2021_Greece_wildfires",
+  },
+  {
+    id: "188-chatgpt-launches",
+    src: photo188,
+    title: "ChatGPT launches",
+    category: "Science & Nature",
+    date: "2022-11-30",
+    description: "Sam Altman's short post announcing ChatGPT.",
+    photographer: "Screenshot of Sam Altman's post",
+    credits: {
+      author: "Screenshot of Sam Altman's post",
+      source: "Your copy in public/photos/chatgpt.jpg",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://en.wikipedia.org/wiki/ChatGPT",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing.",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/ChatGPT",
+  },
+  {
+    id: "200-penicillin-production",
+    src: photo200,
+    title: "Penicillin production",
+    category: "Science & Nature",
+    date: "c. 1943",
+    description: "Two women fill glass flasks used to grow the mould that makes penicillin. Alexander Fleming discovered the drug in 1928, but it was mass-produced only during the Second World War. It was the first widely used antibiotic and has saved millions of lives.",
+    photographer: "Not confirmed",
+    credits: {
+      author: "Not confirmed",
+      source: "Your copy, images/penicilin.avif; original source not recorded",
+      license: "All rights reserved",
+      freeToReuse: false,
+      sourcePage: "https://en.wikipedia.org/wiki/History_of_penicillin",
+      usageNote: "Copyrighted press or archive photo. Get permission or a licence from the rights holder before publishing. The date is an estimate.",
+    },
+    wikipedia: "https://en.wikipedia.org/wiki/Penicillin",
   },
 ];
